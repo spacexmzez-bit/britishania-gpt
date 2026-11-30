@@ -395,6 +395,26 @@
       "How Parliament works",
       "UK Parliament",
       "https://www.parliament.uk/globalassets/about-parliament/how-parliament-works/accessible-resources/how-it-works-e-text-accessible.pdf"
+    ],
+    "dday4": [
+      "D-Day",
+      "National Army Museum",
+      "https://www.nam.ac.uk/explore/d-day"
+    ],
+    "normandy4": [
+      "Battle of Normandy",
+      "National Army Museum",
+      "https://www.nam.ac.uk/explore/normandy-campaign"
+    ],
+    "gallipoli4": [
+      "Gallipoli campaign",
+      "National Army Museum",
+      "https://www.nam.ac.uk/explore/gallipoli"
+    ],
+    "britainair4": [
+      "Introduction to the phases of the Battle of Britain",
+      "RAF Museum",
+      "https://www.rafmuseum.org.uk/our-collection/supporting-research/online-exhibitions/introduction-to-the-phases-of-the-battle-of-britain/"
     ]
   },
   "records": [
@@ -1423,7 +1443,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "British commander at [[quebec|Quebec]] during the Seven Years' War.",
+          "text": "British commander at Quebec during the Seven Years' War.",
           "sources": [
             "g2bio",
             "sevenyears4"
@@ -4442,7 +4462,8 @@
         "windsor1917",
         "windsor",
         "george5",
-        "world-war1"
+        "world-war1",
+        "gallipoli"
       ],
       "investigations": [
         [
@@ -4787,6 +4808,14 @@
           "sources": [
             "ww2archive4"
           ]
+        },
+        {
+          "text": "The Battle of Britain and the Allied landing in Normandy were among the decisive campaigns in Europe. Allied victory was a multinational effort, including the Soviet war effort in the east and contributions from Britain, the United States, Canada and other countries.",
+          "sources": [
+            "britainair4",
+            "dday4",
+            "normandy4"
+          ]
         }
       ],
       "quiz": {
@@ -4806,7 +4835,10 @@
         "queen-mother",
         "blitz",
         "singapore1942",
-        "ve-vj"
+        "ve-vj",
+        "battle-britain",
+        "dday",
+        "montgomery"
       ],
       "investigations": [
         [
@@ -5654,6 +5686,75 @@
           "sources": [
             "windsorbio",
             "christmas4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gallipoli",
+      "type": "battle",
+      "title": "Gallipoli campaign",
+      "date": "1915–1916",
+      "region": "Europe",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "Allied troops from Britain, France and the empire fought Ottoman forces in a campaign that ended in Allied withdrawal. It became particularly important to Australian, New Zealand and Turkish remembrance.",
+          "sources": [
+            "gallipoli4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "battle-britain",
+      "type": "battle",
+      "title": "Battle of Britain",
+      "date": "1940",
+      "region": "Britain",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "The Royal Air Force resisted the German air offensive after the fall of France. The broader bombing campaign brought further hardship to civilian communities.",
+          "sources": [
+            "britainair4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dday",
+      "type": "battle",
+      "title": "D-Day and Normandy campaign",
+      "date": "1944",
+      "region": "Europe",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "Allied forces established a foothold in France and eventually broke out of Normandy, hastening the defeat of Nazi Germany.",
+          "sources": [
+            "dday4",
+            "normandy4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "montgomery",
+      "type": "person",
+      "title": "Bernard Montgomery",
+      "date": "Active 1942–1945",
+      "region": "Europe",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "British general who commanded Allied land forces during the initial Normandy landings under the supreme command of Dwight Eisenhower.",
+          "sources": [
+            "dday4"
           ]
         }
       ]
