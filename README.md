@@ -1,10 +1,10 @@
 # Britishania — a crown in the making
 
-An interactive, source-linked history game tracing the monarchy from the early kingdoms to the present. **Release 5.0.0: Volumes I–V (914–present)** are available. Volume V is the thematic synthesis of the four chronological volumes. The development roadmap is implemented; outstanding external fact-checking and browser verification are recorded below.
+An interactive, source-linked history game tracing the monarchy from the early kingdoms to the present. **Release 6.0.0: Volumes I–V (914–present)** are available. Volume V is the thematic synthesis of the four chronological volumes. The development roadmap is implemented; outstanding external fact-checking and browser verification are recorded below.
 
 ## Play
 
-Clone or download the repository and open `index.html` in a modern browser. No build step, framework, API, account or server dependency is required. A local static server also works:
+Clone or download the repository and open `index.html` in a modern browser. No build step, framework, API or account is required. A local static server is recommended for consistent IndexedDB origin behaviour:
 
 ```sh
 python3 -m http.server 8000
@@ -12,7 +12,7 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000. To host via GitHub Pages, publish the root of the main branch; hosting has not been configured as part of this release.
 
-Start at 914, continue across all five volumes, or select any volume independently from the Story page. Progress from earlier releases remains compatible in the same browser/origin.
+Start at 914, continue across all five volumes, or select any volume independently from the Story page. Progress from earlier releases migrates automatically when opened in the same browser profile and origin (scheme, host and port). A first-visit field guide opens after the journal is loaded; use **How to play** in the header or **Replay guide** in the footer to revisit it.
 
 ## What's included
 
@@ -38,8 +38,10 @@ Start at 914, continue across all five volumes, or select any volume independent
 - A filterable fifteen-case removal and abdication index, a people-and-society hub, and an evidence-versus-legend browser.
 - Recorded parent–child paths from Charles III to William I and Alfred the Great, including the West Saxon link through Edward the Exile, Saint Margaret and Matilda of Scotland.
 - Searchable, paginated source library with transparent research status for every source entry.
-- Local browser progress; no remote storage or tracking. Progress may not persist if local storage is blocked.
-- Original decorative SVG and CSS; no third-party pictures or external fonts.
+- IndexedDB journal with automatic legacy migration, queued writes, recovery snapshot and saved/unsaved status; no remote storage or tracking.
+- Six-step first-visit field guide, with a practice question, skip/back/next controls and replay. The practice question does not alter the game's 121 quests.
+- Original matte paper, leather, brass, cloth and damask CSS decorations; context-specific royal court, manuscript, campaign and archive settings. No third-party pictures or external fonts.
+- Grouped archive menus retain all earlier routes, search and deep links.
 
 Phase 2 covers English kings and claimants from the Norman Conquest to Elizabeth I, Scottish monarchs through James VI, Welsh resistance and legal incorporation, the changing Irish lordship and kingdom, Parliament, the Hundred Years' War, the Wars of the Roses, Tudor religious reforms, popular revolts and succession.
 
@@ -49,19 +51,31 @@ Phase 4 covers every reigning British monarch from George I through Charles III,
 
 Phase 5 connects the earlier chronological volumes and adds the 1927 titles legislation, Isabella of France, Constance Markievicz, Nancy Astor and two early genealogical bridge profiles. It distinguishes regnal dates from lifetimes, claimants from settled monarchs, and changes of ruler from constitutional abolition. The genealogy additions retain their historical era labels (Volumes I and II); Phase 5's table counts additions by development phase.
 
+Phase 6 changes presentation and persistence, not the historical catalogue. The royal-court setting is decorative and selected for court-related chapters, certain royal profiles, houses and succession pages; it is not a claim about the physical location of each narrated event. The campaign theme applies to battle records and selected political turning-point indexes.
+
+## Your local journal
+
+- Primary storage: IndexedDB database `britishania`, version 1, object store `progress`, key `main`. Records contain solved chapter IDs, last visited chapter and a save timestamp.
+- Existing `britishania-progress-v1` localStorage saves are validated and merged on startup without dropping valid completed chapters. A recovery snapshot under the same key is retained and updated when possible so an interrupted asynchronous write or denied IndexedDB does not unnecessarily lose progress. IndexedDB remains the primary store; completions are merged during each database transaction to avoid overwriting another tab's solved quests.
+- The journal status shows opening, saving, IndexedDB saved, local recovery mode or unavailable storage. If neither storage mechanism works, progress remains in memory only for the current page session.
+- The tutorial's independent `britishania-tutorial-v1` localStorage flag is set when it opens for the first time, including when the player skips it. Replay does not reset progress. If localStorage is denied, the guide can reappear on later page loads.
+- Clearing site data, changing the origin or browser profile, or browser storage eviction can remove or isolate the journal. No cloud sync, export or account recovery is provided. The same stable HTTP origin is recommended; file:// storage behaviour varies across browsers.
+
 This is a selective educational narrative, not an exhaustive encyclopaedia of every ruler, conflict, or relative. The regional explorer is schematic, not a reconstruction of exact historical borders. Family trees include only selected relationships; the comparison uses recorded ancestry and can report no connection even where historical relatives exist. Some citations link to institutional biography indexes instead of a dedicated page for each fact; Phase 5 performed structural checks over every source record and a targeted independent external review. A comprehensive claim-by-claim and live-link audit is still outstanding.
 
 ## Files and data model
 
-- `index.html`: responsive interface and original styling.
+- `index.html`: base responsive interface, journal and tutorial dialog.
+- `vintage.css`: matte period-inspired visual overhaul and decorative contextual textures.
 - `history.js`: original Volume I catalogue.
 - `phase2.js`: Volume II catalogue and additive updates to stable early records, including William I and the Norman house.
 - `phase3.js`: Volume III catalogue, Interregnum arc tags, and additive links to earlier records.
 - `phase4.js`: Volume IV catalogue and cross-volume updates to earlier stable records.
 - `phase5.js`: final synthesis, cross-era trails, selected regnal and removal sequences, source review metadata, corrections and genealogy additions.
+- `phase6.js`: independent IndexedDB store, migration, save recovery and tutorial controller. Application release 6.0.0; historical catalogue remains version 5.0.0.
 - `game.js`: shared navigation, quizzes, search, timeline, genealogy, investigations, constitutional comparisons, trial dossier, modern constitutional scenarios, succession laboratory and source library.
 
-Scripts load in that order. New content uses `volume` to identify its era. The shared catalogue comprises:
+Historical catalogue scripts load in chronological order, followed by phase6.js and game.js. New content uses `volume` to identify its era. The shared catalogue comprises:
 
 - `sources`: stable keys mapped to title, publisher/author and URL.
 - `records`: stable IDs, type, title, date label, region, optional house ID, volume, source-tagged paragraphs, optional related IDs, optional investigation links, optional arc tag and quiz.
@@ -80,18 +94,20 @@ node tests/phase2.test.cjs
 node tests/phase3.test.cjs
 node tests/phase4.test.cjs
 node tests/phase5.test.cjs
+node tests/phase6.test.cjs
 node tests/source-audit.cjs
 ```
 
 Tests cover record/source integrity, internal references, navigation, correct and incorrect quiz answers, progress migration, investigation return paths, volume transitions and comparative genealogies, the dedicated arc and its shared progress, trial dossier navigation, and constitutional comparison controls, modern scenario feedback, historical succession case feedback, and multigenerational ancestry to James VI and I. They use a simulated DOM and do not constitute a real-browser visual test, accessibility audit, or independent verification of every historical assertion or external URL.
 
-## Five-phase roadmap
+## Development roadmap
 
 1. Early kingdoms, 914–1066 — implemented.
 2. Medieval dynasties and Tudors, 1066–1603 — implemented.
 3. Stuarts, Civil Wars, Commonwealth and Protectorate, Restoration and revolution, 1603–1714 — implemented.
 4. Hanover, Victoria and modern monarchy, 1714–present — implemented.
 5. Cross-era integration, constitutional system, genealogy, conflict, unusual facts, targeted research audit and final polish — implemented; external verification exceptions documented below.
+6. Vintage redesign, contextual court styling, IndexedDB progress and replayable introductory guide — implemented.
 
 ## Editorial policy
 
@@ -99,11 +115,11 @@ Use reliable sources, original prose and a clear distinction between documented 
 
 ## Release verification and remaining limitations
 
-All five simulated-DOM suites passed against the final development branch. The release suite exercised 1,416 navigation entries, 601 inline record links, 242 correct/incorrect story answers and all 121 chapter completions, plus the historical case/scenario controls and source filtering. These tests check internal structure and behaviour, not the historical truth of every claim.
+All five historical simulated-DOM suites passed against the Phase 6 development branch using the original synchronous legacy-save path. The new Phase 6 suite separately exercises the actual engine integration and a deterministic IndexedDB protocol double, including migration, ordered writes, concurrent-tab completion merging, fallback, abort handling, timeout, reload with localStorage denied, first-visit tutorial, practice, replay and context styling. The release suite exercised 1,416 navigation entries, 601 inline record links, 242 correct/incorrect story answers and all 121 chapter completions, plus the historical case/scenario controls and source filtering. These tests check internal structure and behaviour, not the historical truth of every claim.
 
 - 249 source entries, 248 distinct URL destinations (two stable source IDs intentionally refer to the same Irish Parliament chronology).
-- 39 source entries had relevant page content retrieved or their destination revised during this phase, including three revised destinations. The other 210 entries are marked **external recheck pending**; successful retrieval is not the same as comprehensive independent factual verification.
-- All 249 entries have review metadata in the research library. Earlier source IDs, record IDs and save format are preserved.
+- 39 source entries had relevant page content retrieved or their destination revised during Phase 5, including three revised destinations. The other 210 entries are marked **external recheck pending**; successful retrieval is not the same as comprehensive independent factual verification.
+- All 249 entries have review metadata in the research library. Earlier source IDs, record IDs and existing save compatibility are preserved. No historical catalogue files were changed in Phase 6.
 - Full live URL health checks, a complete independent historical and genealogical fact-check, real-browser visual testing, keyboard/accessibility assessment, and deployment have not been completed in this environment. Focus styling, responsive ledger rules and reduced-motion support were improved, but no WCAG conformance is claimed.
 
 ### Optional follow-up checks
@@ -122,4 +138,4 @@ npx playwright install chromium
 node tests/browser-smoke.cjs
 ```
 
-The optional browser suite is provided but was not executed here. It is intended to test mobile and desktop routes, layout overflow, a real quiz, persistence, source browsing and keyboard focus. Inspect visual layout and accessibility separately. The application remains static and dependency-free, with no external images, analytics, or hosting configured.
+The updated optional browser suite starts a temporary HTTP server and tests mobile and desktop routes, layout overflow, real IndexedDB migration and reload (including removing the recovery snapshot), the tutorial, a real quiz, source browsing and keyboard focus. It was not executed here because the staging repository could not be downloaded into the browser-test environment. Inspect visual layout and accessibility separately. The application remains static and dependency-free, with no external images, analytics, or hosting configured.
