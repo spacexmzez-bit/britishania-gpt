@@ -29,7 +29,7 @@
     "annesrc": [
       "Anne (1702–1714)",
       "Royal Household",
-      "https://www.royal.uk/anne"
+      "https://www.royal.uk/queen-anne"
     ],
     "george1src": [
       "George I (1714–1727)",
@@ -235,6 +235,41 @@
       "Act of Settlement 1700 (historic statutory dating)",
       "legislation.gov.uk",
       "https://www.legislation.gov.uk/aep/Will3/12-13/2"
+    ],
+    "interregnum3": [
+      "Interregnum (1649–1660)",
+      "Royal Household",
+      "https://www.royal.uk/interregnum-1649-1660"
+    ],
+    "boyne3": [
+      "Battle of the Boyne",
+      "National Army Museum",
+      "https://www.nam.ac.uk/explore/battle-boyne"
+    ],
+    "blenheim3": [
+      "Battle of Blenheim",
+      "National Army Museum",
+      "https://www.nam.ac.uk/explore/battle-blenheim"
+    ],
+    "killie3": [
+      "Battle of Killiecrankie (BTL12)",
+      "Historic Environment Scotland",
+      "https://portal.historicenvironment.scot/apex/f?p=1505%3A300%3A%3A%3A%3A%3AVIEWTYPE%2CVIEWREF%3Adesignation%2CBTL12"
+    ],
+    "plot3": [
+      "Overview of the Gunpowder Plot",
+      "UK Parliament",
+      "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentaryauthority/the-gunpowder-plot-of-1605/overview/"
+    ],
+    "plotfaq3": [
+      "Gunpowder Plot: frequently asked questions",
+      "UK Parliament",
+      "https://www.parliament.uk/about/faqs/house-of-commons-faqs/gunpowder-plot/"
+    ],
+    "hanover3": [
+      "The Hanoverians",
+      "Royal Household",
+      "https://www.royal.uk/hanoverians"
     ]
   },
   "records": [
@@ -273,6 +308,12 @@
             "purge3"
           ]
         }
+      ],
+      "related": [
+        "petition1628",
+        "personal-rule",
+        "charles-trial",
+        "charles-execution"
       ]
     },
     {
@@ -290,6 +331,13 @@
             "charles2src",
             "threewars",
             "restoration3"
+          ]
+        },
+        {
+          "text": "In Scotland, the Restoration religious policy led to continued Covenanter resistance. His illegitimate son [[monmouth]] helped suppress one rising but later challenged James II for the crown.",
+          "sources": [
+            "charles2src",
+            "james2src"
           ]
         }
       ]
@@ -311,6 +359,13 @@
             "coronation3"
           ]
         }
+      ],
+      "related": [
+        "monmouth",
+        "seven-bishops",
+        "glorious-revolution",
+        "boyne",
+        "james-pretender"
       ]
     },
     {
@@ -365,6 +420,13 @@
             "revolutionchron"
           ]
         }
+      ],
+      "related": [
+        "union1707",
+        "settlement1701",
+        "anne-veto",
+        "gloucester",
+        "p3-anne"
       ]
     },
     {
@@ -477,7 +539,7 @@
       "title": "George I of Hanover",
       "date": "1714–1727",
       "region": "Britain",
-      "house": "",
+      "house": "hanover",
       "volume": 3,
       "paragraphs": [
         {
@@ -488,6 +550,11 @@
             "succession3"
           ]
         }
+      ],
+      "related": [
+        "hanover",
+        "sophia-hanover",
+        "p3-end"
       ]
     },
     {
@@ -667,6 +734,14 @@
             "rump3"
           ]
         }
+      ],
+      "related": [
+        "commonwealth",
+        "protectorate",
+        "instrument",
+        "humble-petition",
+        "ireland-conquest",
+        "richard-cromwell"
       ]
     },
     {
@@ -1029,6 +1104,13 @@
           "sources": [
             "earlystuart",
             "religion3"
+          ]
+        },
+        {
+          "text": "The names of [[guy-fawkes]] and [[robert-catesby]] remain associated with the failed conspiracy. Its later [[bonfire-tradition|commemoration]] developed a public life of its own.",
+          "sources": [
+            "plot3",
+            "plotfaq3"
           ]
         }
       ]
@@ -2350,7 +2432,10 @@
       "related": [
         "stewart",
         "divine-right",
-        "henry-frederick"
+        "henry-frederick",
+        "guy-fawkes",
+        "robert-catesby",
+        "bonfire-tradition"
       ],
       "investigations": [
         [
@@ -2614,6 +2699,54 @@
       ]
     },
     {
+      "id": "p3-civilians",
+      "type": "story",
+      "title": "History beyond the generals",
+      "date": "1642–1651",
+      "region": "Britain",
+      "house": "",
+      "volume": 3,
+      "paragraphs": [
+        {
+          "text": "A war over the crown was also a crisis in ordinary lives. Families and communities faced divided loyalties, and military activity disrupted daily life. The [[women-civil|National Archives' collection on women]] offers another way to approach the conflict.",
+          "sources": [
+            "womenwars",
+            "armywars"
+          ]
+        },
+        {
+          "text": "The documents left by individuals are valuable precisely because their experiences are not interchangeable. A soldier's account and a civilian's account can illuminate different parts of the same conflict. Do not treat a single experience as representative of every person.",
+          "sources": [
+            "womenwars"
+          ]
+        }
+      ],
+      "quiz": {
+        "question": "What is a sound way to investigate the social history of the wars?",
+        "choices": [
+          "Use only royal biographies",
+          "Compare surviving accounts from different participants",
+          "Assume every village supported the same side"
+        ],
+        "correct": 1,
+        "explanation": "Different records illuminate different perspectives; no single story represents everyone."
+      },
+      "related": [
+        "women-civil",
+        "civil-war1"
+      ],
+      "investigations": [
+        [
+          "Explore civilian perspectives",
+          "women-civil"
+        ],
+        [
+          "Review the wider military conflict",
+          "civil-war1"
+        ]
+      ]
+    },
+    {
       "id": "p3-putney",
       "type": "story",
       "title": "Who deserves a voice in government?",
@@ -2734,6 +2867,13 @@
             "treason3",
             "warrant3"
           ]
+        },
+        {
+          "text": "The question is not whether a modern reader approves of the sentence. Examine the record for who constituted the court, what Charles disputed, and what the surviving warrant can demonstrate about the judgment.",
+          "sources": [
+            "purge3",
+            "warrant3"
+          ]
         }
       ],
       "quiz": {
@@ -2760,6 +2900,10 @@
         [
           "Examine the death warrant's history",
           "charles-execution"
+        ],
+        [
+          "Review the purged Parliament's authority",
+          "prides-purge"
         ]
       ]
     },
@@ -2826,7 +2970,8 @@
           "text": "The Commonwealth inherited a war that had been raging in Ireland since 1641. Cromwell's military campaign was a reconquest, not a democratic invitation to join a republic. Its violence included Drogheda and Wexford.",
           "sources": [
             "irelandwar",
-            "armywars"
+            "armywars",
+            "interregnum3"
           ]
         },
         {
@@ -2886,7 +3031,8 @@
           "text": "Commonwealth victories at [[dunbar]] and [[worcester]] defeated the attempt to regain England. Charles escaped abroad; Scotland came under the republican regime.",
           "sources": [
             "armywars",
-            "charles2src"
+            "charles2src",
+            "interregnum3"
           ]
         }
       ],
@@ -2902,7 +3048,8 @@
       },
       "related": [
         "charles2",
-        "scot-incorporation"
+        "scot-incorporation",
+        "scone-last"
       ],
       "investigations": [
         [
@@ -3003,7 +3150,8 @@
       "related": [
         "protectorate",
         "scot-incorporation",
-        "oliver-cromwell"
+        "oliver-cromwell",
+        "major-generals"
       ],
       "investigations": [
         [
@@ -3037,7 +3185,8 @@
           "text": "The episode reveals a tension: the office created to replace monarchy could develop monarchy-like features without using the title king. The question of succession remained especially difficult.",
           "sources": [
             "protector3",
-            "endprotect3"
+            "endprotect3",
+            "interregnum3"
           ]
         }
       ],
@@ -3203,7 +3352,8 @@
         "uniformity1662",
         "plague1665",
         "fire1666",
-        "samuel-pepys"
+        "samuel-pepys",
+        "covenanter-restoration"
       ],
       "investigations": [
         [
@@ -3268,6 +3418,55 @@
       ]
     },
     {
+      "id": "p3-monmouth",
+      "type": "story",
+      "title": "The rebellion against the new king",
+      "date": "1685",
+      "region": "England",
+      "house": "",
+      "volume": 3,
+      "paragraphs": [
+        {
+          "text": "James II initially succeeded peacefully. His nephew, [[monmouth]], challenged him. The rebellion was defeated at [[sedgemoor]], and Monmouth was executed.",
+          "sources": [
+            "james2src"
+          ]
+        },
+        {
+          "text": "The subsequent [[bloody-assizes]] brought severe punishment to rebels. The king survived this immediate threat, but later political disputes produced a much more serious crisis.",
+          "sources": [
+            "james2src"
+          ]
+        }
+      ],
+      "quiz": {
+        "question": "Who led the defeated rebellion of 1685?",
+        "choices": [
+          "Monmouth",
+          "George of Hanover",
+          "Richard Cromwell"
+        ],
+        "correct": 0,
+        "explanation": "Monmouth was Charles II's illegitimate son."
+      },
+      "related": [
+        "monmouth",
+        "jeffreys",
+        "sedgemoor",
+        "bloody-assizes"
+      ],
+      "investigations": [
+        [
+          "Follow the rival claimant",
+          "monmouth"
+        ],
+        [
+          "Explore the legal aftermath",
+          "bloody-assizes"
+        ]
+      ]
+    },
+    {
       "id": "p3-james",
       "type": "story",
       "title": "A Catholic king and a new Catholic heir",
@@ -3304,7 +3503,8 @@
       "related": [
         "mary-modena",
         "mary2",
-        "william3"
+        "william3",
+        "seven-bishops"
       ],
       "investigations": [
         [
@@ -3366,6 +3566,55 @@
         [
           "Read about the English transfer",
           "glorious-revolution"
+        ]
+      ]
+    },
+    {
+      "id": "p3-jacobite-wars",
+      "type": "story",
+      "title": "The revolution does not bring peace",
+      "date": "1689–1691",
+      "region": "Britain",
+      "house": "",
+      "volume": 3,
+      "paragraphs": [
+        {
+          "text": "James's supporters rejected the new monarchs. In Scotland, the Jacobites won at [[killiecrankie]], but their leader Dundee died and the campaign lost momentum.",
+          "sources": [
+            "killie3"
+          ]
+        },
+        {
+          "text": "In Ireland James and William fought at the [[boyne]]. William won, yet fighting continued until the defeat of the Jacobites at [[aughrim]] in 1691. Later commemorations reflect the different meanings attached to this conflict.",
+          "sources": [
+            "boyne3"
+          ]
+        }
+      ],
+      "quiz": {
+        "question": "Which statement about the Glorious Revolution is best supported?",
+        "choices": [
+          "There was no fighting anywhere",
+          "The settlement led to further conflict in Ireland and Scotland",
+          "James II was restored at the Boyne"
+        ],
+        "correct": 1,
+        "explanation": "The revolution had violent and contested consequences beyond England."
+      },
+      "related": [
+        "jacobites",
+        "dundee",
+        "tyrconnell",
+        "james2"
+      ],
+      "investigations": [
+        [
+          "Follow resistance in Scotland",
+          "killiecrankie"
+        ],
+        [
+          "Follow the war in Ireland",
+          "boyne"
         ]
       ]
     },
@@ -3659,7 +3908,8 @@
         "john-churchill",
         "sarah-churchill",
         "anne-veto",
-        "utrecht"
+        "utrecht",
+        "blenheim"
       ],
       "investigations": [
         [
@@ -3710,7 +3960,8 @@
         "hanover-accession",
         "sophia-missed",
         "jacobites",
-        "settlement1701"
+        "settlement1701",
+        "hanover"
       ],
       "investigations": [
         [
@@ -3721,6 +3972,338 @@
           "Explore the rival claim",
           "james-pretender"
         ]
+      ]
+    },
+    {
+      "id": "hanover",
+      "type": "house",
+      "title": "House of Hanover",
+      "date": "1714–1901 (British crown)",
+      "region": "Britain",
+      "house": "",
+      "volume": 3,
+      "paragraphs": [
+        {
+          "text": "This dynasty succeeded Anne through Sophia's Protestant line. Its first British king, [[george1]], was a great-grandson of James VI and I. The next volume follows the Hanoverian kings and Queen Victoria.",
+          "sources": [
+            "george1src",
+            "succession3",
+            "hanover3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guy-fawkes",
+      "type": "person",
+      "title": "Guy Fawkes",
+      "date": "Died 1606",
+      "region": "England",
+      "house": "",
+      "volume": 3,
+      "paragraphs": [
+        {
+          "text": "One of the conspirators in the failed Gunpowder Plot. His name became especially associated with the plot in public memory, though Robert Catesby was its leading organiser. Fawkes was convicted of treason.",
+          "sources": [
+            "plot3",
+            "plotfaq3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "robert-catesby",
+      "type": "person",
+      "title": "Robert Catesby",
+      "date": "Died 1605",
+      "region": "England",
+      "house": "",
+      "volume": 3,
+      "paragraphs": [
+        {
+          "text": "Leading figure in the failed plot against James I and Parliament. The conspiracy was rooted in religious and political grievances; it failed to gain broad Catholic support.",
+          "sources": [
+            "plot3",
+            "plotfaq3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bonfire-tradition",
+      "type": "oddity",
+      "title": "Why is Guy Fawkes remembered?",
+      "date": "From 1605",
+      "region": "Britain",
+      "house": "",
+      "volume": 3,
+      "paragraphs": [
+        {
+          "text": "Annual thanksgiving for the failure of the conspiracy developed into a public commemoration. Although its statutory basis ended in the nineteenth century, Bonfire Night survived as a tradition.",
+          "sources": [
+            "plotfaq3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "monmouth",
+      "type": "person",
+      "title": "James Scott, Duke of Monmouth",
+      "date": "1649–1685",
+      "region": "England",
+      "house": "",
+      "volume": 3,
+      "paragraphs": [
+        {
+          "text": "An illegitimate son of Charles II. His attempt to displace James II ended in defeat at Sedgemoor and his execution.",
+          "sources": [
+            "james2src",
+            "charles2src"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jeffreys",
+      "type": "person",
+      "title": "George Jeffreys",
+      "date": "Chief Justice in 1685",
+      "region": "England",
+      "house": "",
+      "volume": 3,
+      "paragraphs": [
+        {
+          "text": "Judge associated with the severe punishment of participants in Monmouth's rebellion, remembered as the Bloody Assizes.",
+          "sources": [
+            "james2src"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sedgemoor",
+      "type": "battle",
+      "title": "Battle of Sedgemoor",
+      "date": "1685",
+      "region": "England",
+      "house": "",
+      "volume": 3,
+      "paragraphs": [
+        {
+          "text": "James II's forces defeated the rebellion led by the Duke of Monmouth, securing the new king's immediate military position.",
+          "sources": [
+            "james2src"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bloody-assizes",
+      "type": "event",
+      "title": "Bloody Assizes",
+      "date": "1685",
+      "region": "England",
+      "house": "",
+      "volume": 3,
+      "paragraphs": [
+        {
+          "text": "After Monmouth's defeat, prosecutions and harsh punishments followed under Judge Jeffreys.",
+          "sources": [
+            "james2src"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seven-bishops",
+      "type": "event",
+      "title": "Trial of the Seven Bishops",
+      "date": "1688",
+      "region": "England",
+      "house": "",
+      "volume": 3,
+      "paragraphs": [
+        {
+          "text": "After petitioning against James II's Declaration of Indulgence, seven bishops were prosecuted for seditious libel and acquitted. The outcome exposed the political opposition to the king's policies.",
+          "sources": [
+            "james2src"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dundee",
+      "type": "person",
+      "title": "John Graham of Claverhouse, Viscount Dundee",
+      "date": "Died 1689",
+      "region": "Scotland",
+      "house": "",
+      "volume": 3,
+      "paragraphs": [
+        {
+          "text": "Jacobite leader who won at Killiecrankie but died as a result of the battle, weakening the rising.",
+          "sources": [
+            "killie3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "killiecrankie",
+      "type": "battle",
+      "title": "Battle of Killiecrankie",
+      "date": "1689",
+      "region": "Scotland",
+      "house": "",
+      "volume": 3,
+      "paragraphs": [
+        {
+          "text": "A Jacobite victory over William's government forces did not secure the rising's long-term success; Dundee's death deprived it of effective leadership.",
+          "sources": [
+            "killie3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "boyne",
+      "type": "battle",
+      "title": "Battle of the Boyne",
+      "date": "1690",
+      "region": "Ireland",
+      "house": "",
+      "volume": 3,
+      "paragraphs": [
+        {
+          "text": "William III defeated the forces of James II. The conflict continued into 1691; later commemoration has made the battle particularly significant and contested in Ireland.",
+          "sources": [
+            "boyne3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aughrim",
+      "type": "battle",
+      "title": "Battle of Aughrim",
+      "date": "1691",
+      "region": "Ireland",
+      "house": "",
+      "volume": 3,
+      "paragraphs": [
+        {
+          "text": "The severe defeat of the Jacobite army in Ireland ended its realistic prospects of restoring James II there.",
+          "sources": [
+            "boyne3",
+            "killie3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tyrconnell",
+      "type": "person",
+      "title": "Richard Talbot, Earl of Tyrconnell",
+      "date": "Active 1689–1691",
+      "region": "Ireland",
+      "house": "",
+      "volume": 3,
+      "paragraphs": [
+        {
+          "text": "Irish commander and supporter of James II during the Williamite war.",
+          "sources": [
+            "boyne3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blenheim",
+      "type": "battle",
+      "title": "Battle of Blenheim",
+      "date": "1704",
+      "region": "Europe",
+      "house": "",
+      "volume": 3,
+      "paragraphs": [
+        {
+          "text": "Marlborough and Prince Eugene led an allied victory against French and Bavarian forces, changing the course of the War of the Spanish Succession.",
+          "sources": [
+            "blenheim3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "major-generals",
+      "type": "system",
+      "title": "Rule of the Major-Generals",
+      "date": "1655–1657",
+      "region": "England",
+      "house": "",
+      "volume": 3,
+      "paragraphs": [
+        {
+          "text": "Cromwell placed regional administration under military leaders for part of the Protectorate. This was another demonstration of military influence over political and religious life.",
+          "sources": [
+            "interregnum3",
+            "protector3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "women-civil",
+      "type": "event",
+      "title": "Women and communities in the Civil Wars",
+      "date": "1642–1651",
+      "region": "Britain",
+      "house": "",
+      "volume": 3,
+      "paragraphs": [
+        {
+          "text": "The conflict affected households and livelihoods as well as armies and MPs. Women's experiences and contributions appear in surviving petitions, letters and other records; the archive provides opportunities to investigate those perspectives.",
+          "sources": [
+            "womenwars",
+            "armywars"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "covenanter-restoration",
+      "type": "event",
+      "title": "Covenanter resistance under Charles II",
+      "date": "1666–1679",
+      "region": "Scotland",
+      "house": "",
+      "volume": 3,
+      "paragraphs": [
+        {
+          "text": "The reintroduction of episcopal church government provoked renewed resistance. The Pentland Rising and later defeat at Bothwell Bridge illustrate the continuing conflict after the Restoration.",
+          "sources": [
+            "charles2src"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scone-last",
+      "type": "oddity",
+      "title": "The last coronation at Scone",
+      "date": "1651",
+      "region": "Scotland",
+      "house": "",
+      "volume": 3,
+      "paragraphs": [
+        {
+          "text": "Charles II was crowned at Scone while England was a republic. His ceremony was the last royal coronation held there.",
+          "sources": [
+            "charles2src",
+            "interregnum3"
+          ]
+        }
       ]
     }
   ],
@@ -3913,6 +4496,14 @@
       "sources": [
         "endprotect3"
       ]
+    },
+    {
+      "parent": "charles2",
+      "child": "monmouth",
+      "sources": [
+        "james2src",
+        "charles2src"
+      ]
     }
   ],
   "ties": [
@@ -3974,6 +4565,12 @@
       "mary-princess-royal",
       "william-orange2",
       "Spouses",
+      "williamandmary"
+    ],
+    [
+      "william3",
+      "mary2",
+      "First cousins as well as spouses",
       "williamandmary"
     ]
   ],
