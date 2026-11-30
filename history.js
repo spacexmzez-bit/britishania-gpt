@@ -174,12 +174,12 @@ globalThis.HISTORY = {
     ],
     "hywel": [
       "Hywel Dda",
-      "Stephen Joseph Williams, Dictionary of Welsh Biography (1959)",
+      "Stephen Joseph Williams, Dictionary of Welsh Biography",
       "https://www.biography.wales/article/s-HYWE-DDA-0950.html"
     ],
     "gruff": [
       "Gruffudd ap Llywelyn",
-      "Thomas Jones, Dictionary of Welsh Biography (1959)",
+      "Thomas Jones, Dictionary of Welsh Biography",
       "https://biography.wales/article/arc_s-GRUF-APL-1063.html"
     ],
     "clon": [
@@ -226,7 +226,7 @@ globalThis.HISTORY = {
       "house": "",
       "paragraphs": [
         {
-          "text": "[[sweyn]] and his son [[canute]] won the English throne through conquest. Cnut's sons [[harefoot]] and [[harthacnut]] followed.",
+          "text": "[[sweyn]] and his son [[canute]] won the English throne through conquest. [[canute|Cnut]]'s sons [[harefoot]] and [[harthacnut]] followed.",
           "sources": [
             "sweyn",
             "cnut",
@@ -278,7 +278,7 @@ globalThis.HISTORY = {
       "house": "",
       "paragraphs": [
         {
-          "text": "[[duncan1]] inherited through his mother, a daughter of [[malcolm2]]. His son [[malcolm3]] eventually restored that line to power after the reigns of Macbeth and Lulach.",
+          "text": "[[duncan1]] inherited through his mother, a daughter of [[malcolm2]]. His son [[malcolm3]] eventually restored that line to power after the reigns of [[macbeth1|Macbeth]] and [[lulach1|Lulach]].",
           "sources": [
             "duncan",
             "scotgene",
@@ -346,7 +346,7 @@ globalThis.HISTORY = {
       "house": "wessex",
       "paragraphs": [
         {
-          "text": "Alfred's son expanded southern power with his sister Æthelflæd. His son Æthelstan continued the expansion.",
+          "text": "Alfred's son expanded southern power with his sister [[aethelflaed|Æthelflæd]]. His son [[athelstan|Æthelstan]] continued the expansion.",
           "sources": [
             "elder"
           ]
@@ -397,7 +397,7 @@ globalThis.HISTORY = {
       "house": "wessex",
       "paragraphs": [
         {
-          "text": "Æthelstan's half-brother. He faced renewed resistance in the north and was killed in 946. His brother Eadred took the crown.",
+          "text": "[[athelstan|Æthelstan]]'s half-brother. He faced renewed resistance in the north and was killed in 946. His brother [[eadred|Eadred]] took the crown.",
           "sources": [
             "edmund",
             "red"
@@ -414,7 +414,7 @@ globalThis.HISTORY = {
       "house": "wessex",
       "paragraphs": [
         {
-          "text": "Brother of Edmund I. His reign ended independent Scandinavian kingship at York in 954; his nephews succeeded him.",
+          "text": "Brother of [[edmund1|Edmund I]]. His reign ended independent Scandinavian kingship at York in 954; his nephews succeeded him.",
           "sources": [
             "red",
             "vikings"
@@ -431,7 +431,7 @@ globalThis.HISTORY = {
       "house": "wessex",
       "paragraphs": [
         {
-          "text": "Edmund's older son. His rule fractured when Mercia and Northumbria moved away from his authority. His brother Edgar took over the whole kingdom after his death.",
+          "text": "Edmund's older son. His rule fractured when Mercia and Northumbria moved away from his authority. His brother [[edgar1|Edgar]] took over the whole kingdom after his death.",
           "sources": [
             "wig",
             "gar"
@@ -448,7 +448,7 @@ globalThis.HISTORY = {
       "house": "wessex",
       "paragraphs": [
         {
-          "text": "Edmund's younger son reunited the kingdom after Eadwig died. He supported church reform and a common coinage. He was crowned in Bath in 973.",
+          "text": "Edmund's younger son reunited the kingdom after [[eadwig|Eadwig]] died. He supported church reform and a common coinage. He was crowned in Bath in 973.",
           "sources": [
             "gar",
             "red"
@@ -465,7 +465,7 @@ globalThis.HISTORY = {
       "house": "wessex",
       "paragraphs": [
         {
-          "text": "Son of Edgar and half-brother of Æthelred. He was murdered at Corfe in 978 and later venerated as a martyr.",
+          "text": "Son of [[edgar1|Edgar]] and half-brother of [[aethelred|Æthelred]]. He was murdered at Corfe in 978 and later venerated as a martyr.",
           "sources": [
             "unready",
             "kings"
@@ -482,7 +482,7 @@ globalThis.HISTORY = {
       "house": "wessex",
       "paragraphs": [
         {
-          "text": "Edgar's younger son. He paid tribute to invading forces, ordered attacks on Danes in 1002 and lost the throne to Sweyn in 1013. He came back the next year.",
+          "text": "[[edgar1|Edgar]]'s younger son. He paid tribute to invading forces, ordered attacks on Danes in 1002 and lost the throne to [[sweyn|Sweyn]] in 1013. He came back the next year.",
           "sources": [
             "unready"
           ]
@@ -498,7 +498,7 @@ globalThis.HISTORY = {
       "house": "danish",
       "paragraphs": [
         {
-          "text": "Danish king who displaced Æthelred. He died soon after securing England; his son Cnut eventually returned as conqueror.",
+          "text": "Danish king who displaced [[aethelred|Æthelred]]. He died soon after securing England; his son [[canute|Cnut]] eventually returned as conqueror.",
           "sources": [
             "sweyn"
           ]
@@ -514,7 +514,7 @@ globalThis.HISTORY = {
       "house": "wessex",
       "paragraphs": [
         {
-          "text": "Æthelred's son fought Cnut, agreed to share the kingdom after defeat, and died later in 1016.",
+          "text": "[[aethelred|Æthelred]]'s son fought [[canute|Cnut]], agreed to share the kingdom after defeat, and died later in 1016.",
           "sources": [
             "iron"
           ]
@@ -530,7 +530,7 @@ globalThis.HISTORY = {
       "house": "danish",
       "paragraphs": [
         {
-          "text": "Sweyn's son became ruler of England, Denmark and Norway. He married Emma, retained English institutions and governed with earls while abroad.",
+          "text": "[[sweyn|Sweyn]]'s son became ruler of England, Denmark and Norway. He married [[emma|Emma]], retained English institutions and governed with earls while abroad.",
           "sources": [
             "cnut"
           ]
@@ -546,7 +546,7 @@ globalThis.HISTORY = {
       "house": "danish",
       "paragraphs": [
         {
-          "text": "Cnut's son by Ælfgifu of Northampton. He secured the whole English kingdom while his half-brother Harthacnut was occupied abroad.",
+          "text": "[[canute|Cnut]]'s son by Ælfgifu of Northampton. He secured the whole English kingdom while his half-brother [[harthacnut|Harthacnut]] was occupied abroad.",
           "sources": [
             "hare"
           ]
@@ -562,7 +562,7 @@ globalThis.HISTORY = {
       "house": "danish",
       "paragraphs": [
         {
-          "text": "Son of Emma and Cnut. He gained England when Harold Harefoot died, and brought his maternal half-brother Edward back from exile.",
+          "text": "Son of [[emma|Emma]] and [[canute|Cnut]]. He gained England when [[harefoot|Harold Harefoot]] died, and brought his maternal half-brother Edward back from exile.",
           "sources": [
             "hartha",
             "hare"
@@ -579,7 +579,7 @@ globalThis.HISTORY = {
       "house": "wessex",
       "paragraphs": [
         {
-          "text": "Son of Æthelred and Emma. He came to the throne after Harthacnut, married Edith and died childless. His relationship with the Godwin family shaped his reign.",
+          "text": "Son of [[aethelred|Æthelred]] and [[emma|Emma]]. He came to the throne after [[harthacnut|Harthacnut]], married Edith and died childless. His relationship with the Godwin family shaped his reign.",
           "sources": [
             "conf"
           ]
@@ -646,7 +646,7 @@ globalThis.HISTORY = {
       "house": "",
       "paragraphs": [
         {
-          "text": "Married both Æthelred and Cnut, and was mother to Edward the Confessor and Harthacnut. Their succession makes her central to both dynasties.",
+          "text": "Married both [[aethelred|Æthelred]] and [[canute|Cnut]], and was mother to [[confessor|Edward the Confessor]] and [[harthacnut|Harthacnut]]. Their succession makes her central to both dynasties.",
           "sources": [
             "conf",
             "cnut",
@@ -664,7 +664,7 @@ globalThis.HISTORY = {
       "house": "",
       "paragraphs": [
         {
-          "text": "Cnut's earlier partner and mother of Harold Harefoot. Her son's claim competed with Emma's son's claim.",
+          "text": "[[canute|Cnut]]'s earlier partner and mother of [[harefoot|Harold Harefoot]]. Her son's claim competed with [[emma|Emma]]'s son's claim.",
           "sources": [
             "hare",
             "cnut"
@@ -681,7 +681,7 @@ globalThis.HISTORY = {
       "house": "",
       "paragraphs": [
         {
-          "text": "A powerful earl under Cnut and Edward; his daughter Edith married Edward. Conflict with Edward showed how much leverage the leading earls could have.",
+          "text": "A powerful earl under [[canute|Cnut]] and Edward; his daughter Edith married Edward. Conflict with Edward showed how much leverage the leading earls could have.",
           "sources": [
             "conf"
           ]
@@ -746,7 +746,7 @@ globalThis.HISTORY = {
       "house": "",
       "paragraphs": [
         {
-          "text": "Archbishop of Canterbury and a leading figure in the reform of monasteries during Edgar's reign.",
+          "text": "Archbishop of Canterbury and a leading figure in the reform of monasteries during [[edgar1|Edgar]]'s reign.",
           "sources": [
             "gar",
             "cam"
@@ -779,7 +779,7 @@ globalThis.HISTORY = {
       "house": "alpin",
       "paragraphs": [
         {
-          "text": "Alba's king during Æthelstan's rise and an opponent at Brunanburh.",
+          "text": "Alba's king during [[athelstan|Æthelstan]]'s rise and an opponent at Brunanburh.",
           "sources": [
             "stan",
             "scotlist"
@@ -898,7 +898,7 @@ globalThis.HISTORY = {
       "house": "alpin",
       "paragraphs": [
         {
-          "text": "Killed in the contest for power against Malcolm II.",
+          "text": "Killed in the contest for power against [[malcolm2|Malcolm II]].",
           "sources": [
             "kenneth"
           ]
@@ -931,7 +931,7 @@ globalThis.HISTORY = {
       "house": "dunkeld",
       "paragraphs": [
         {
-          "text": "Grandson of Malcolm II through Bethoc. His attempt to extend authority over Moray ended in his death in battle against Macbeth.",
+          "text": "Grandson of [[malcolm2|Malcolm II]] through Bethoc. His attempt to extend authority over Moray ended in his death in battle against [[macbeth1|Macbeth]].",
           "sources": [
             "duncan"
           ]
@@ -963,7 +963,7 @@ globalThis.HISTORY = {
       "house": "",
       "paragraphs": [
         {
-          "text": "Granddaughter of Kenneth III, wife of Macbeth and mother of Lulach by an earlier marriage. Her ancestry helped support Macbeth's claim.",
+          "text": "Granddaughter of Kenneth III, wife of [[macbeth1|Macbeth]] and mother of [[lulach1|Lulach]] by an earlier marriage. Her ancestry helped support [[macbeth1|Macbeth]]'s claim.",
           "sources": [
             "macbeth",
             "lulach"
@@ -980,7 +980,7 @@ globalThis.HISTORY = {
       "house": "moray",
       "paragraphs": [
         {
-          "text": "Gruoch's son and Macbeth's stepson. His short reign ended when Malcolm killed him.",
+          "text": "Gruoch's son and [[macbeth1|Macbeth]]'s stepson. His short reign ended when Malcolm killed him.",
           "sources": [
             "lulach"
           ]
@@ -996,7 +996,7 @@ globalThis.HISTORY = {
       "house": "dunkeld",
       "paragraphs": [
         {
-          "text": "Duncan's son regained power after defeating Macbeth and Lulach. His reign continues into the next phase.",
+          "text": "Duncan's son regained power after defeating [[macbeth1|Macbeth]] and [[lulach1|Lulach]]. His reign continues into the next phase.",
           "sources": [
             "malcolm",
             "lulach"
@@ -1095,7 +1095,7 @@ globalThis.HISTORY = {
       "house": "",
       "paragraphs": [
         {
-          "text": "Royal authority reached daily life through laws, currency and towns. Æthelstan regulated trade and coinage; Edgar promoted a common currency across his realm.",
+          "text": "Royal authority reached daily life through laws, currency and towns. [[athelstan|Æthelstan]] regulated trade and coinage; [[edgar1|Edgar]] promoted a common currency across his realm.",
           "sources": [
             "stan",
             "gar"
@@ -1128,7 +1128,7 @@ globalThis.HISTORY = {
       "house": "",
       "paragraphs": [
         {
-          "text": "Æthelstan defeated an alliance involving Constantine II of Alba and Scandinavian forces associated with Dublin. It strengthened his position without turning Scotland or Ireland into English territory.",
+          "text": "[[athelstan|Æthelstan]] defeated an alliance involving Constantine II of Alba and Scandinavian forces associated with Dublin. It strengthened his position without turning Scotland or Ireland into English territory.",
           "sources": [
             "stan",
             "early"
@@ -1145,7 +1145,7 @@ globalThis.HISTORY = {
       "house": "",
       "paragraphs": [
         {
-          "text": "Æthelstan brought York under his authority in 927. Scandinavian kingship returned later, and its permanent end came in 954 with Erik Bloodaxe's death.",
+          "text": "[[athelstan|Æthelstan]] brought York under his authority in 927. Scandinavian kingship returned later, and its permanent end came in 954 with [[erik|Erik Bloodaxe]]'s death.",
           "sources": [
             "bl",
             "vikings"
@@ -1162,7 +1162,7 @@ globalThis.HISTORY = {
       "house": "",
       "paragraphs": [
         {
-          "text": "Æthelred ordered violence against Danes in England. The order is historically attested, but its implementation and geographic extent should not be assumed to have been uniform.",
+          "text": "[[aethelred|Æthelred]] ordered violence against Danes in England. The order is historically attested, but its implementation and geographic extent should not be assumed to have been uniform.",
           "sources": [
             "unready"
           ]
@@ -1178,7 +1178,7 @@ globalThis.HISTORY = {
       "house": "",
       "paragraphs": [
         {
-          "text": "Cnut defeated Edmund Ironside. A settlement divided their authority; Edmund's death later that year left Cnut in control.",
+          "text": "[[canute|Cnut]] defeated Edmund Ironside. A settlement divided their authority; Edmund's death later that year left [[canute|Cnut]] in control.",
           "sources": [
             "iron",
             "cnut"
@@ -1195,7 +1195,7 @@ globalThis.HISTORY = {
       "house": "",
       "paragraphs": [
         {
-          "text": "Brian Boru's forces won, but Brian and his heir Murchad died. The idea that the battle simply drove Vikings out of Ireland is a misleading popular myth.",
+          "text": "[[brian|Brian Boru]]'s forces won, but Brian and his heir Murchad died. The idea that the battle simply drove Vikings out of Ireland is a misleading popular myth.",
           "sources": [
             "clon",
             "boru"
@@ -1212,7 +1212,7 @@ globalThis.HISTORY = {
       "house": "",
       "paragraphs": [
         {
-          "text": "Macbeth died in battle against Malcolm Canmore, setting up the final struggle with Lulach.",
+          "text": "[[macbeth1|Macbeth]] died in battle against [[malcolm3|Malcolm Canmore]], setting up the final struggle with [[lulach1|Lulach]].",
           "sources": [
             "macbeth",
             "lulach"
@@ -1229,7 +1229,7 @@ globalThis.HISTORY = {
       "house": "",
       "paragraphs": [
         {
-          "text": "The Norwegian invasion led by Harald Hardrada, backed by Tostig, defeated the northern earls before Harold II confronted the invaders.",
+          "text": "The Norwegian invasion led by [[hardrada|Harald Hardrada]], backed by Tostig, defeated the northern earls before Harold II confronted the invaders.",
           "sources": [
             "north",
             "harold"
@@ -1280,7 +1280,7 @@ globalThis.HISTORY = {
       "house": "",
       "paragraphs": [
         {
-          "text": "The famous story is traditionally read as Cnut demonstrating the limits of royal authority, not believing he could command nature. Treat it as an anecdote, not a verified eyewitness report.",
+          "text": "The famous story is traditionally read as [[canute|Cnut]] demonstrating the limits of royal authority, not believing he could command nature. Treat it as an anecdote, not a verified eyewitness report.",
           "sources": [
             "cnut"
           ]
@@ -1312,7 +1312,7 @@ globalThis.HISTORY = {
       "house": "",
       "paragraphs": [
         {
-          "text": "Shakespeare transformed the historical record for drama. Duncan was killed in battle, not murdered as an elderly guest in Macbeth's castle.",
+          "text": "Shakespeare transformed the historical record for drama. Duncan was killed in battle, not murdered as an elderly guest in [[macbeth1|Macbeth]]'s castle.",
           "sources": [
             "macbeth"
           ]
@@ -1328,7 +1328,7 @@ globalThis.HISTORY = {
       "house": "",
       "paragraphs": [
         {
-          "text": "Æthelred's nickname is a play on bad or absent counsel. It is a historical judgement, not a description of his morning routine.",
+          "text": "[[aethelred|Æthelred]]'s nickname is a play on bad or absent counsel. It is a historical judgement, not a description of his morning routine.",
           "sources": [
             "unready"
           ]
@@ -1383,7 +1383,7 @@ globalThis.HISTORY = {
       "house": "",
       "paragraphs": [
         {
-          "text": "Edward's sister Æthelflæd has taken on the defence of Mercia. Instead of thinking only about kings and battles, look at [[money|fortified towns]]: these made it harder for enemies to dominate territory and gave rulers secure centres.",
+          "text": "Edward's sister [[aethelflaed|Æthelflæd]] has taken on the defence of Mercia. Instead of thinking only about kings and battles, look at [[money|fortified towns]]: these made it harder for enemies to dominate territory and gave rulers secure centres.",
           "sources": [
             "chester",
             "elder"
@@ -1421,14 +1421,14 @@ globalThis.HISTORY = {
       "house": "",
       "paragraphs": [
         {
-          "text": "Æthelstan inherits the power built by his father. Bringing York under his rule in 927 is the turning point that makes him generally recognised as the first king of a united England.",
+          "text": "[[athelstan|Æthelstan]] inherits the power built by his father. Bringing York under his rule in 927 is the turning point that makes him generally recognised as the first king of a united England.",
           "sources": [
             "bl",
             "stan"
           ]
         },
         {
-          "text": "The new realm is challenged at [[brunanburh]] in 937. Æthelstan wins. Yet his influence over other rulers is not the same thing as annexing their kingdoms.",
+          "text": "The new realm is challenged at [[brunanburh]] in 937. [[athelstan|Æthelstan]] wins. Yet his influence over other rulers is not the same thing as annexing their kingdoms.",
           "sources": [
             "stan",
             "early"
@@ -1459,7 +1459,7 @@ globalThis.HISTORY = {
       "house": "",
       "paragraphs": [
         {
-          "text": "Æthelstan dies childless. His half-brother [[edmund1]] inherits the throne but is killed in 946. Next comes [[eadred]]. York remains a problem until 954, when independent Viking kingship there ends.",
+          "text": "[[athelstan|Æthelstan]] dies childless. His half-brother [[edmund1]] inherits the throne but is killed in 946. Next comes [[eadred]]. York remains a problem until 954, when independent Viking kingship there ends.",
           "sources": [
             "edmund",
             "red",
@@ -1467,7 +1467,7 @@ globalThis.HISTORY = {
           ]
         },
         {
-          "text": "Even then, the royal family does not agree on everything. [[eadwig]] loses the support of important regions, which recognise [[edgar1]] instead. The whole kingdom is reunited when Eadwig dies in 959.",
+          "text": "Even then, the royal family does not agree on everything. [[eadwig]] loses the support of important regions, which recognise [[edgar1]] instead. The whole kingdom is reunited when [[eadwig|Eadwig]] dies in 959.",
           "sources": [
             "wig",
             "gar"
@@ -1498,13 +1498,13 @@ globalThis.HISTORY = {
       "house": "",
       "paragraphs": [
         {
-          "text": "Under Edgar, government is about more than holding land. His reign sees church reform and standardised coinage. [[dunstan]] helps drive the religious changes.",
+          "text": "Under [[edgar1|Edgar]], government is about more than holding land. His reign sees church reform and standardised coinage. [[dunstan]] helps drive the religious changes.",
           "sources": [
             "gar"
           ]
         },
         {
-          "text": "A king has to work with powerful people. Explore [[council]] to see the difference between taking advice from nobles and living under a modern constitution. When Edgar dies in 975, his son [[martyr]] takes over. His murder three years later brings his half-brother to the throne.",
+          "text": "A king has to work with powerful people. Explore [[council]] to see the difference between taking advice from nobles and living under a modern constitution. When [[edgar1|Edgar]] dies in 975, his son [[martyr]] takes over. His murder three years later brings his half-brother to the throne.",
           "sources": [
             "witan",
             "unready"
@@ -1535,13 +1535,13 @@ globalThis.HISTORY = {
       "house": "",
       "paragraphs": [
         {
-          "text": "Æthelred inherits a violent succession dispute. Renewed Scandinavian attacks put England under pressure, and the king uses tribute payments to deal with invading armies. In 1002 he orders the attack remembered as [[brice]].",
+          "text": "[[aethelred|Æthelred]] inherits a violent succession dispute. Renewed Scandinavian attacks put England under pressure, and the king uses tribute payments to deal with invading armies. In 1002 he orders the attack remembered as [[brice]].",
           "sources": [
             "unready"
           ]
         },
         {
-          "text": "By 1013 [[sweyn]] is accepted as king and Æthelred leaves for Normandy. Sweyn's death in 1014 allows Æthelred to return. Losing the throne does not automatically end a family's claim.",
+          "text": "By 1013 [[sweyn]] is accepted as king and [[aethelred|Æthelred]] leaves for Normandy. [[sweyn|Sweyn]]'s death in 1014 allows [[aethelred|Æthelred]] to return. Losing the throne does not automatically end a family's claim.",
           "sources": [
             "sweyn",
             "unready"
@@ -1572,14 +1572,14 @@ globalThis.HISTORY = {
       "house": "",
       "paragraphs": [
         {
-          "text": "Æthelred dies in 1016. His son [[ironside]] challenges Cnut but is defeated at [[ash]]. The two agree to share power. When Edmund dies later that year, [[canute]] becomes sole king of England.",
+          "text": "[[aethelred|Æthelred]] dies in 1016. His son [[ironside]] challenges [[canute|Cnut]] but is defeated at [[ash]]. The two agree to share power. When Edmund dies later that year, [[canute]] becomes sole king of England.",
           "sources": [
             "iron",
             "cnut"
           ]
         },
         {
-          "text": "Cnut's rule reaches Denmark and Norway too. He relies on earls, retains English governing arrangements and marries [[emma]]. The result is one ruler over several kingdoms, not a single uniform British state.",
+          "text": "[[canute|Cnut]]'s rule reaches Denmark and Norway too. He relies on earls, retains English governing arrangements and marries [[emma]]. The result is one ruler over several kingdoms, not a single uniform British state.",
           "sources": [
             "cnut"
           ]
@@ -1609,14 +1609,14 @@ globalThis.HISTORY = {
       "house": "",
       "paragraphs": [
         {
-          "text": "Cnut dies and his sons compete. [[harefoot]] gains the upper hand in England while [[harthacnut]] is tied up in Denmark. Harold is sole ruler from 1037; his death in 1040 opens the way for his half-brother.",
+          "text": "[[canute|Cnut]] dies and his sons compete. [[harefoot]] gains the upper hand in England while [[harthacnut]] is tied up in Denmark. Harold is sole ruler from 1037; his death in 1040 opens the way for his half-brother.",
           "sources": [
             "hare",
             "hartha"
           ]
         },
         {
-          "text": "Emma links both the old dynasty and the new. Her son by Cnut, Harthacnut, brings back her son by Æthelred, Edward. Edward then succeeds in 1042 — a return of the West Saxon royal line.",
+          "text": "[[emma|Emma]] links both the old dynasty and the new. Her son by [[canute|Cnut]], [[harthacnut|Harthacnut]], brings back her son by [[aethelred|Æthelred]], Edward. Edward then succeeds in 1042 — a return of the West Saxon royal line.",
           "sources": [
             "hartha",
             "conf"
@@ -1662,7 +1662,7 @@ globalThis.HISTORY = {
           ]
         },
         {
-          "text": "Macbeth kills Duncan in battle and reigns until 1057. His stepson follows briefly before [[malcolm3]] takes the crown. Don't mistake Shakespeare's plot for the actual story.",
+          "text": "[[macbeth1|Macbeth]] kills Duncan in battle and reigns until 1057. His stepson follows briefly before [[malcolm3]] takes the crown. Don't mistake Shakespeare's plot for the actual story.",
           "sources": [
             "macbeth",
             "lulach",
@@ -1859,7 +1859,7 @@ globalThis.HISTORY = {
       "quiz": {
         "choices": [
           "Harold Harefoot",
-          "Edgar the Confessor",
+          "Edward the Confessor",
           "William of Normandy"
         ],
         "correct": 2,
