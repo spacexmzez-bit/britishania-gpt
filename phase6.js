@@ -3,7 +3,7 @@
 "use strict";
 const LEGACY="britishania-progress-v1", DB="britishania", STORE="progress", SLOT="main", GUIDE="britishania-tutorial-v1";
 function createProgressStore({indexedDB,localStorage,isChapter,notify=()=>{},timeout=3500}){
- let db=null,mode="loading",queue=Promise.resolve(),pending=0,mirrorOK=false;
+ let db=null,mode="loading",queue=Promise.resolve(),pending=0,mirrorOK=false,lastStamp=0;
  const clean=v=>({done:[...new Set((Array.isArray(v?.done)?v.done:[]).filter(id=>typeof id==="string"&&isChapter(id)))],last:isChapter(v?.last)?v.last:"opening",updatedAt:Number.isFinite(v?.updatedAt)?v.updatedAt:0});
  const merge=(a,b)=>{a=clean(a);b=clean(b);return {done:[...new Set([...a.done,...b.done])],last:b.updatedAt>=a.updatedAt?b.last:a.last,updatedAt:Math.max(a.updatedAt,b.updatedAt)};};
  function readMirror(){try{return clean(JSON.parse(localStorage.getItem(LEGACY)||"null"));}catch{return clean(null);}}
@@ -18,24 +18,26 @@ function createProgressStore({indexedDB,localStorage,isChapter,notify=()=>{},tim
   try{request=indexedDB.open(DB,1);request.onupgradeneeded=()=>{const d=request.result;if(!d.objectStoreNames.contains(STORE))d.createObjectStore(STORE);};request.onsuccess=()=>finish(null,request.result);request.onerror=()=>finish(request.error||Error("Open failed"));request.onblocked=()=>finish(Error("Database upgrade blocked"));}catch(e){finish(e);}
  });}
  function transact(value){return new Promise((resolve,reject)=>{
-  let tx,result;
+  let tx,result;const timer=setTimeout(()=>{try{tx?.abort();}catch{}reject(Error("Database transaction timed out"));},timeout);
+  const success=v=>{clearTimeout(timer);resolve(v);},failure=e=>{clearTimeout(timer);reject(e);};
   try{tx=db.transaction(STORE,"readwrite");const store=tx.objectStore(STORE),request=store.get(SLOT);
-   request.onsuccess=()=>{try{result=request.result?merge(request.result,value):clean(value);store.put(result,SLOT);}catch(e){try{tx.abort();}catch{}reject(e);}};
-   tx.oncomplete=()=>resolve(result);tx.onabort=()=>reject(tx.error||Error("Save aborted"));tx.onerror=()=>{}; 
-  }catch(e){reject(e);}
+   request.onsuccess=()=>{try{result=request.result?merge(request.result,value):clean(value);store.put(result,SLOT);}catch(e){try{tx.abort();}catch{}failure(e);}};
+   tx.oncomplete=()=>success(result);tx.onabort=()=>failure(tx.error||Error("Save aborted"));tx.onerror=()=>{};
+  }catch(e){failure(e);}
  });}
  async function load(){
-  let old=readMirror();mirror(old);status();
+  let old=readMirror();lastStamp=old.updatedAt;mirror(old);status();
   try{db=await open();db.onversionchange=()=>fallback();db.onclose=()=>fallback();
-   const result=await transact(old);mirror(result);mode="indexeddb";status();return result;
+   const result=await transact(old);lastStamp=Math.max(lastStamp,result.updatedAt);mirror(result);mode="indexeddb";status();return result;
   }catch{fallback();return old;}
  }
  function save(value){
   // A synchronous recovery snapshot protects against tab closure before an async commit.
-  const snapshot=mirror({...clean(value),updatedAt:Date.now()});
+  lastStamp=Math.max(Date.now(),lastStamp+1,readMirror().updatedAt+1);
+  const snapshot=mirror({...clean(value),updatedAt:lastStamp});
   if(mode!=="indexeddb"){mode=mirrorOK?"fallback":"memory";status();return Promise.resolve(snapshot);}
   pending++;status();
-  queue=queue.then(async()=>{try{if(!db)throw Error("Database closed");const result=await transact(snapshot);mirror(result);return result;}catch{fallback();return snapshot;}finally{pending--;status();}});
+  queue=queue.then(async()=>{try{if(!db)throw Error("Database closed");const result=await transact(snapshot);lastStamp=Math.max(lastStamp,result.updatedAt);mirror(result);return result;}catch{fallback();return snapshot;}finally{pending--;status();}});
   return queue;
  }
  return {load,save};
@@ -64,7 +66,7 @@ function initTutorial({document,localStorage}){
  }
  function show(){
   if(dialog.open)return;opener=document.activeElement;index=0;
-  if(typeof dialog.showModal==="function")dialog.showModal();else dialog.setAttribute("open","");
+  try{if(typeof dialog.showModal==="function")dialog.showModal();else dialog.setAttribute("open","");}catch{dialog.setAttribute("open","");}
   mark();render();
  }
  function restore(){if(opener&&typeof opener.focus==="function")opener.focus();else replay.focus();}
