@@ -175,6 +175,21 @@
       "The House of Windsor",
       "Royal Household",
       "https://www.royal.uk/house-windsor?page=1"
+    ],
+    "matildaabbey5": [
+      "Matilda (Maud), wife of Henry I",
+      "Westminster Abbey",
+      "https://www.westminster-abbey.org/abbey-commemorations/royals/matilda-maud-wife-of-henry-i"
+    ],
+    "margaret5": [
+      "Six things you might not know about Saint Margaret",
+      "Historic Environment Scotland",
+      "https://blog.historicenvironment.scot/2019/03/6-things-st-margaret/"
+    ],
+    "saxonlink5": [
+      "The Saxon Connection: St Margaret of Scotland, Morgan Colman's Genealogies, and James VI & I's Anglo-Scottish Union Project",
+      "Royal Studies Journal",
+      "https://rsj.winchester.ac.uk/articles/299/files/submission/proof/299-1-2161-1-10-20210521.pdf"
     ]
   },
   "updates": {
@@ -529,9 +544,71 @@
       "related": [
         "p5-evidence"
       ]
+    },
+    "margaret-sc": {
+      "paragraphs": [
+        {
+          "text": "Daughter of [[edward-exile]], sister of [[edgar2]] and wife of [[malcolm3]]. Her children included David I and [[matilda-scotland]], whose descendants carried West Saxon ancestry into the later English royal line.",
+          "sources": [
+            "matildaabbey5",
+            "margaret5",
+            "saxonlink5"
+          ]
+        }
+      ],
+      "related": [
+        "edward-exile",
+        "matilda-scotland",
+        "edgar2"
+      ]
     }
   },
   "records": [
+    {
+      "id": "edward-exile",
+      "type": "person",
+      "title": "Edward the Exile",
+      "date": "Died 1057",
+      "region": "England",
+      "house": "wessex",
+      "volume": 1,
+      "paragraphs": [
+        {
+          "text": "Son of [[ironside]] and father of [[margaret-sc]] and [[edgar2]]. He lived abroad and returned during Edward the Confessor's reign, but died before the succession crisis of 1066.",
+          "sources": [
+            "saxonlink5",
+            "margaret5"
+          ]
+        }
+      ],
+      "related": [
+        "confessor",
+        "matilda-scotland"
+      ]
+    },
+    {
+      "id": "matilda-scotland",
+      "type": "person",
+      "title": "Matilda of Scotland (Edith)",
+      "date": "1080–1118",
+      "region": "England",
+      "house": "",
+      "volume": 2,
+      "paragraphs": [
+        {
+          "text": "Daughter of [[malcolm3]] and [[margaret-sc]]. She married [[henry1]] in 1100 and was mother of [[matilda-empress]]. Her marriage connected the West Saxon, Scottish and Norman royal families.",
+          "sources": [
+            "matildaabbey5",
+            "saxonlink5"
+          ]
+        }
+      ],
+      "related": [
+        "edward-exile",
+        "henry2",
+        "david1"
+      ]
+    },
     {
       "id": "titles1927",
       "type": "system",
@@ -796,6 +873,14 @@
           ]
         },
         {
+          "text": "You can follow the West Saxon line into later dynasties through [[edward-exile]], his daughter [[margaret-sc]], and [[matilda-scotland]], wife of Henry I. This relationship connects the early archive with the later royal family without relying on legendary ancestry.",
+          "sources": [
+            "matildaabbey5",
+            "saxonlink5",
+            "margaret5"
+          ]
+        },
+        {
           "text": "The [[settlement1701]] selected Sophia's eligible Protestant line, and the [[succession2013]] altered male preference for later births. Compare Hanoverian and Jacobite ancestry before deciding which line the 1714 statute preferred.",
           "sources": [
             "actsettle5",
@@ -807,7 +892,10 @@
         "settlement1701",
         "succession2013",
         "james-pretender",
-        "george1"
+        "george1",
+        "matilda-scotland",
+        "alfred1",
+        "charles3"
       ],
       "quiz": {
         "question": "Does finding a shared ancestor automatically establish who had the lawful right to rule?",
@@ -1203,6 +1291,48 @@
       "sources": [
         "ed2audit"
       ]
+    },
+    {
+      "parent": "ironside",
+      "child": "edward-exile",
+      "sources": [
+        "saxonlink5"
+      ]
+    },
+    {
+      "parent": "edward-exile",
+      "child": "margaret-sc",
+      "sources": [
+        "margaret5"
+      ]
+    },
+    {
+      "parent": "edward-exile",
+      "child": "edgar2",
+      "sources": [
+        "saxonlink5"
+      ]
+    },
+    {
+      "parent": "malcolm3",
+      "child": "matilda-scotland",
+      "sources": [
+        "matildaabbey5"
+      ]
+    },
+    {
+      "parent": "margaret-sc",
+      "child": "matilda-scotland",
+      "sources": [
+        "matildaabbey5"
+      ]
+    },
+    {
+      "parent": "matilda-scotland",
+      "child": "matilda-empress",
+      "sources": [
+        "matildaabbey5"
+      ]
     }
   ],
   "ties": [
@@ -1211,6 +1341,12 @@
       "isabella-france",
       "Spouses",
       "ed2audit"
+    ],
+    [
+      "henry1",
+      "matilda-scotland",
+      "Spouses",
+      "matildaabbey5"
     ]
   ],
   "review": {
@@ -1332,7 +1468,7 @@
     },
     "ireland4": {
       "status": "retrieved",
-      "note": "Relevant source text retrieved during Phase 5; not an exhaustive claim-by-claim verification."
+      "note": "Also referenced as irelandchron; the two source entries have the same destination. Stable IDs retained."
     },
     "pmappoint4": {
       "status": "retrieved",
@@ -1751,8 +1887,8 @@
       "note": "Metadata and internal citation references included in structural checks; external page and individual claims not independently rechecked in Phase 5."
     },
     "irelandchron": {
-      "status": "pending",
-      "note": "Metadata and internal citation references included in structural checks; external page and individual claims not independently rechecked in Phase 5."
+      "status": "retrieved",
+      "note": "Same retrieved Parliament chronology as Ireland4; existing reference keys retained for old bookmarks."
     },
     "putney3": {
       "status": "pending",
@@ -2197,6 +2333,18 @@
     "hanoverarch4": {
       "status": "pending",
       "note": "Metadata and internal citation references included in structural checks; external page and individual claims not independently rechecked in Phase 5."
+    },
+    "matildaabbey5": {
+      "status": "retrieved",
+      "note": "Relevant relationship evidence retrieved during Phase 5."
+    },
+    "margaret5": {
+      "status": "retrieved",
+      "note": "Relevant relationship evidence retrieved during Phase 5."
+    },
+    "saxonlink5": {
+      "status": "retrieved",
+      "note": "Relevant relationship evidence retrieved during Phase 5."
     }
   },
   "trails": [
