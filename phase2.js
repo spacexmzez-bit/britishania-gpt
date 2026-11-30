@@ -240,6 +240,46 @@
       "The Tower of London as a prison",
       "Historic Royal Palaces",
       "https://www.hrp.org.uk/tower-of-london/history-and-stories/tower-of-london-prison/"
+    ],
+    "tudorfamily": [
+      "Tudor dynasty family tree",
+      "Historic Royal Palaces",
+      "https://www.hrp.org.uk/media/2935/tudor-dynasty-family-tree-school-resource.pdf"
+    ],
+    "claimants1562": [
+      "Claimants to the English throne in 1562: family tree",
+      "Historic Royal Palaces",
+      "https://www.hrp.org.uk/media/1231/teach045-claimantstoenglishthrone1562_familytree.pdf"
+    ],
+    "yorktitles": [
+      "Announcement of titles: Cambridge",
+      "Royal Household",
+      "https://www.everydayexceptional.royal.uk/announcement-titles"
+    ],
+    "yorkists2": [
+      "The Yorkists",
+      "Royal Household",
+      "https://www.royal.uk/yorkists"
+    ],
+    "lancastrians2": [
+      "The Lancastrians",
+      "Royal Household",
+      "https://www.royal.uk/lancastrians"
+    ],
+    "welshancestry": [
+      "How Henry VII used his Welsh ancestry to secure the English Crown",
+      "Historic Royal Palaces",
+      "https://www.hrp.org.uk/blog/how-henry-vii-used-his-welsh-ancestry-to-secure-the-english-crown/"
+    ],
+    "elizyorksrc": [
+      "Elizabeth of York",
+      "Historic Royal Palaces",
+      "https://www.hrp.org.uk/tower-of-london/history-and-stories/elizabeth-of-york/"
+    ],
+    "beasts": [
+      "Hampton Court Beasts",
+      "Historic Royal Palaces",
+      "https://www.hrp.org.uk/hampton-court-palace/hampton-court-beasts/"
     ]
   },
   "records": [
@@ -330,6 +370,14 @@
           "sources": [
             "medeng",
             "princes2"
+          ]
+        },
+        {
+          "text": "The male line can be traced through [[edmund-langley]] and [[cambridge]]. The descendants of [[lionel]] provided a separate claim through the maternal line. Both were branches of Edward III's family.",
+          "sources": [
+            "yorktitles",
+            "hen6src",
+            "lancastrians2"
           ]
         }
       ]
@@ -805,6 +853,13 @@
           "sources": [
             "hen7src"
           ]
+        },
+        {
+          "text": "His descent through [[margaret-beaufort]] linked him to John of Gaunt, while [[edmund-tudor]] connected him to Welsh ancestry. The pedigree his government commissioned also included legendary figures; those are not included as factual ancestry.",
+          "sources": [
+            "rich3src",
+            "welshancestry"
+          ]
         }
       ]
     },
@@ -858,6 +913,13 @@
           "text": "A great-niece of Henry VIII, proclaimed after Edward VI's death. Mary displaced her after nine days. Jane was executed in 1554.",
           "sources": [
             "janesrc"
+          ]
+        },
+        {
+          "text": "Her mother was [[frances-brandon]], the daughter of [[mary-tudor]], Henry VIII's sister. This explains why Jane was a Tudor descendant without being Henry VIII's daughter.",
+          "sources": [
+            "tudorfamily",
+            "claimants1562"
           ]
         }
       ]
@@ -2365,7 +2427,9 @@
           "sources": [
             "medeng",
             "hen7src",
-            "medwar"
+            "medwar",
+            "yorkists2",
+            "lancastrians2"
           ]
         }
       ]
@@ -3322,6 +3386,13 @@
             "princes2",
             "hen6src"
           ]
+        },
+        {
+          "text": "The Lancastrian cause suffered a decisive reversal in 1471 at [[barnet]] and [[tewkesbury]]. Henry VI and his heir died. The surviving Tudor claim emerged from a different branch of the extended family.",
+          "sources": [
+            "hen6src",
+            "rich3src"
+          ]
         }
       ],
       "quiz": {
@@ -3337,7 +3408,14 @@
       "related": [
         "lancaster",
         "york-house",
-        "towton"
+        "towton",
+        "edmund-langley",
+        "lionel",
+        "margaret-anjou",
+        "wakefield",
+        "barnet",
+        "tewkesbury",
+        "henry6-death"
       ],
       "investigations": [
         [
@@ -3421,6 +3499,13 @@
           "sources": [
             "hen7src"
           ]
+        },
+        {
+          "text": "Henry's mother [[margaret-beaufort]] was central to his Lancastrian ancestry. His father's Welsh background also shaped his presentation of the dynasty. Explore [[tudor-legend]] to see the difference between a political pedigree and documented family history.",
+          "sources": [
+            "rich3src",
+            "welshancestry"
+          ]
         }
       ],
       "quiz": {
@@ -3436,7 +3521,10 @@
       "related": [
         "tudor",
         "james-sc4",
-        "james6"
+        "james6",
+        "margaret-beaufort",
+        "edmund-tudor",
+        "tudor-legend"
       ],
       "investigations": [
         [
@@ -3590,7 +3678,9 @@
         "somerset",
         "northumberland",
         "kett-rebellion",
-        "jane-execution"
+        "jane-execution",
+        "frances-brandon",
+        "mary-tudor"
       ],
       "investigations": [
         [
@@ -3806,6 +3896,288 @@
           "Trace the new king's ancestry",
           "james6"
         ]
+      ]
+    },
+    {
+      "id": "edmund-langley",
+      "type": "person",
+      "title": "Edmund of Langley, Duke of York",
+      "date": "1341–1402",
+      "region": "England",
+      "house": "",
+      "volume": 2,
+      "paragraphs": [
+        {
+          "text": "Son of [[edward3]] and great-grandfather of Edward IV. His son Richard was Earl of Cambridge.",
+          "sources": [
+            "yorktitles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cambridge",
+      "type": "person",
+      "title": "Richard of Conisburgh, Earl of Cambridge",
+      "date": "Died 1415",
+      "region": "England",
+      "house": "",
+      "volume": 2,
+      "paragraphs": [
+        {
+          "text": "Son of Edmund of Langley and father of Richard, Duke of York.",
+          "sources": [
+            "yorktitles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lionel",
+      "type": "person",
+      "title": "Lionel of Antwerp, Duke of Clarence",
+      "date": "1338–1368",
+      "region": "England",
+      "house": "",
+      "volume": 2,
+      "paragraphs": [
+        {
+          "text": "Edward III's son whose descendants furnished the Duke of York with an additional claim through his mother's family.",
+          "sources": [
+            "hen6src",
+            "lancastrians2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "margaret-beaufort",
+      "type": "person",
+      "title": "Lady Margaret Beaufort",
+      "date": "1443–1509",
+      "region": "England",
+      "house": "",
+      "volume": 2,
+      "paragraphs": [
+        {
+          "text": "Mother of Henry VII and descendant of John of Gaunt. Her son's blood claim depended on her Lancastrian ancestry; she remained influential during his reign.",
+          "sources": [
+            "rich3src",
+            "elizyorksrc",
+            "tudorfamily"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "john-beaufort",
+      "type": "person",
+      "title": "John Beaufort, Duke of Somerset",
+      "date": "1404–1444",
+      "region": "England",
+      "house": "",
+      "volume": 2,
+      "paragraphs": [
+        {
+          "text": "Father of Margaret Beaufort and a member of the Beaufort branch of the Lancastrian family.",
+          "sources": [
+            "beasts",
+            "rich3src"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edmund-tudor",
+      "type": "person",
+      "title": "Edmund Tudor",
+      "date": "Died 1456",
+      "region": "Wales",
+      "house": "",
+      "volume": 2,
+      "paragraphs": [
+        {
+          "text": "Son of Owen Tudor and father of Henry VII. He died before Henry's birth.",
+          "sources": [
+            "welshancestry",
+            "tudorfamily"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "owen-tudor",
+      "type": "person",
+      "title": "Owen Tudor (Owain ap Maredudd)",
+      "date": "Died 1461",
+      "region": "Wales",
+      "house": "",
+      "volume": 2,
+      "paragraphs": [
+        {
+          "text": "Welsh grandfather of Henry VII, through Edmund Tudor. Later dynastic accounts celebrated his Welsh ancestry.",
+          "sources": [
+            "welshancestry"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mary-tudor",
+      "type": "person",
+      "title": "Mary Tudor, Queen of France",
+      "date": "1496–1533",
+      "region": "England",
+      "house": "",
+      "volume": 2,
+      "paragraphs": [
+        {
+          "text": "Daughter of Henry VII and Elizabeth of York, and grandmother of Lady Jane Grey through Frances Brandon. Distinguish her from Mary I of England.",
+          "sources": [
+            "tudorfamily",
+            "claimants1562",
+            "hen7src"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frances-brandon",
+      "type": "person",
+      "title": "Frances Brandon",
+      "date": "1517–1559",
+      "region": "England",
+      "house": "",
+      "volume": 2,
+      "paragraphs": [
+        {
+          "text": "Daughter of Mary Tudor and mother of Lady Jane Grey.",
+          "sources": [
+            "tudorfamily",
+            "claimants1562"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "margaret-anjou",
+      "type": "person",
+      "title": "Margaret of Anjou",
+      "date": "Queen consort 1445–1461; 1470–1471",
+      "region": "England",
+      "house": "",
+      "volume": 2,
+      "paragraphs": [
+        {
+          "text": "Henry VI's queen and a persistent supporter of his political cause and their son's succession.",
+          "sources": [
+            "hen6src"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "edward-westminster",
+      "type": "person",
+      "title": "Edward of Westminster, Prince of Wales",
+      "date": "1453–1471",
+      "region": "England",
+      "house": "",
+      "volume": 2,
+      "paragraphs": [
+        {
+          "text": "Son of Henry VI and Margaret of Anjou. Died during the Lancastrian defeat at Tewkesbury.",
+          "sources": [
+            "hen6src"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wakefield",
+      "type": "battle",
+      "title": "Battle of Wakefield",
+      "date": "1460",
+      "region": "England",
+      "house": "",
+      "volume": 2,
+      "paragraphs": [
+        {
+          "text": "Richard, Duke of York died during the conflict, leaving his son Edward to carry the Yorkist claim.",
+          "sources": [
+            "hen6src"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "barnet",
+      "type": "battle",
+      "title": "Battle of Barnet",
+      "date": "1471",
+      "region": "England",
+      "house": "",
+      "volume": 2,
+      "paragraphs": [
+        {
+          "text": "Edward IV defeated Warwick's forces, helping end Henry VI's restoration.",
+          "sources": [
+            "hen6src"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tewkesbury",
+      "type": "battle",
+      "title": "Battle of Tewkesbury",
+      "date": "1471",
+      "region": "England",
+      "house": "",
+      "volume": 2,
+      "paragraphs": [
+        {
+          "text": "Edward IV's victory destroyed the immediate Lancastrian dynastic challenge. Henry VI's son died in the battle and Henry died in the Tower soon afterwards.",
+          "sources": [
+            "hen6src",
+            "lancastrians2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "henry6-death",
+      "type": "event",
+      "title": "The deaths of Henry VI and his heir",
+      "date": "1471",
+      "region": "England",
+      "house": "",
+      "volume": 2,
+      "paragraphs": [
+        {
+          "text": "After the defeats at Barnet and Tewkesbury, the Lancastrian royal line lost both Henry VI and his son. Henry's death in the Tower is generally understood as a killing, but the precise circumstances are uncertain.",
+          "sources": [
+            "hen6src",
+            "lancastrians2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tudor-legend",
+      "type": "oddity",
+      "title": "Henry Tudor's legendary family tree",
+      "date": "Late 15th century",
+      "region": "Wales",
+      "house": "",
+      "volume": 2,
+      "paragraphs": [
+        {
+          "text": "Henry VII commissioned a pedigree to bolster his claim. It included supposed descent from Arthur and Brutus of Troy. Such legendary claims are not treated as documented parent–child relationships in this game.",
+          "sources": [
+            "welshancestry"
+          ]
+        }
       ]
     }
   ],
@@ -4278,6 +4650,104 @@
       "sources": [
         "james6src"
       ]
+    },
+    {
+      "parent": "edward3",
+      "child": "edmund-langley",
+      "sources": [
+        "yorktitles"
+      ]
+    },
+    {
+      "parent": "edmund-langley",
+      "child": "cambridge",
+      "sources": [
+        "yorktitles"
+      ]
+    },
+    {
+      "parent": "cambridge",
+      "child": "york-duke",
+      "sources": [
+        "yorktitles"
+      ]
+    },
+    {
+      "parent": "edward3",
+      "child": "lionel",
+      "sources": [
+        "hen6src"
+      ]
+    },
+    {
+      "parent": "margaret-beaufort",
+      "child": "henry7",
+      "sources": [
+        "tudorfamily"
+      ]
+    },
+    {
+      "parent": "john-beaufort",
+      "child": "margaret-beaufort",
+      "sources": [
+        "beasts"
+      ]
+    },
+    {
+      "parent": "owen-tudor",
+      "child": "edmund-tudor",
+      "sources": [
+        "welshancestry"
+      ]
+    },
+    {
+      "parent": "edmund-tudor",
+      "child": "henry7",
+      "sources": [
+        "tudorfamily"
+      ]
+    },
+    {
+      "parent": "henry7",
+      "child": "mary-tudor",
+      "sources": [
+        "tudorfamily"
+      ]
+    },
+    {
+      "parent": "elizabeth-york",
+      "child": "mary-tudor",
+      "sources": [
+        "tudorfamily"
+      ]
+    },
+    {
+      "parent": "mary-tudor",
+      "child": "frances-brandon",
+      "sources": [
+        "tudorfamily"
+      ]
+    },
+    {
+      "parent": "frances-brandon",
+      "child": "jane-grey",
+      "sources": [
+        "tudorfamily"
+      ]
+    },
+    {
+      "parent": "henry6",
+      "child": "edward-westminster",
+      "sources": [
+        "hen6src"
+      ]
+    },
+    {
+      "parent": "margaret-anjou",
+      "child": "edward-westminster",
+      "sources": [
+        "hen6src"
+      ]
     }
   ],
   "ties": [
@@ -4406,6 +4876,24 @@
       "catherine-parr",
       "Spouses (at different times)",
       "wives2"
+    ],
+    [
+      "lionel",
+      "york-duke",
+      "Maternal-line ancestor / descendant",
+      "hen6src"
+    ],
+    [
+      "john-gaunt",
+      "margaret-beaufort",
+      "Great-grandfather / great-granddaughter",
+      "rich3src"
+    ],
+    [
+      "henry6",
+      "margaret-anjou",
+      "Spouses",
+      "hen6src"
     ]
   ],
   "updates": {
