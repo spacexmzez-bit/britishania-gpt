@@ -16,11 +16,20 @@ header{background:#142a28;color:#f8f1df;padding:18px clamp(16px,4vw,54px);border
 .tile[aria-current="page"]{outline:2px solid var(--gold);outline-offset:2px}
 #power-results .panel h3{margin:1.15rem 0 .35rem;font-size:1rem}
 #power-results .panel p{margin:.25rem 0 .5rem}
+
+.ledger{display:grid;gap:0}.ledgerrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;padding:12px 2px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.ledgerrow:last-child{border-bottom:0}.ledgerrow small{display:block;color:var(--muted);margin-top:5px}.ledgerrow strong{font-weight:600}
+.secondary[aria-current="page"]{outline:2px solid var(--gold);outline-offset:2px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+button:disabled{cursor:default;opacity:.65} .tile,.panel{overflow-wrap:anywhere}
+#source-page{align-self:center} .ref{display:inline-block;min-width:1.5em;text-align:center}
+@media(max-width:520px){.ledgerrow{grid-template-columns:1fr;gap:4px}.actions{flex-wrap:wrap}.filters label{min-width:0}.filters input,.filters select{max-width:100%}.nav a{min-height:40px;display:inline-flex;align-items:center}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 <script src="history.js" defer></script>
 <script src="phase2.js" defer></script>
 <script src="phase3.js" defer></script>
 <script src="phase4.js" defer></script>
+<script src="phase5.js" defer></script>
 <script defer src="game.js"></script>
 </head>
 <body>
@@ -30,8 +39,8 @@ header{background:#142a28;color:#f8f1df;padding:18px clamp(16px,4vw,54px);border
 <form id="searchform" class="searchbox" role="search"><input id="searchtext" aria-label="Search historical records" placeholder="Search people, battles, years…" autocomplete="off"><button class="secondary compact" type="submit">Search</button></form></div>
 <nav class="nav" aria-label="Main navigation" id="nav"></nav>
 </header>
-<div class="layout"><div id="progress" class="progressbar"></div><main id="main" tabindex="-1"></main></div>
-<footer class="footer">Britishania · Volumes I–IV · 914–present · Original educational text and decorative graphics · <a href="#sources">Sources &amp; evidence</a></footer>
+<div class="layout"><div id="progress" class="progressbar" role="status" aria-live="polite"></div><main id="main" tabindex="-1"></main></div>
+<footer class="footer">Britishania · Volumes I–V · 914–present · v5.0 · Original educational text and decorative graphics · <a href="#sources">Sources &amp; evidence</a></footer>
 <noscript>This interactive game needs JavaScript. Enable it and reload the page.</noscript>
 </body>
 </html>
