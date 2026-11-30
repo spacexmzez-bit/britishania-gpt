@@ -415,6 +415,16 @@
       "Introduction to the phases of the Battle of Britain",
       "RAF Museum",
       "https://www.rafmuseum.org.uk/our-collection/supporting-research/online-exhibitions/introduction-to-the-phases-of-the-battle-of-britain/"
+    ],
+    "hanover1837src": [
+      "Ernest Augustus, Duke of Cumberland and King of Hanover",
+      "National Portrait Gallery",
+      "https://www.npg.org.uk/collections/search/person/mp01137/ernest-augustus-duke-of-cumberland-and-king-of-hanover?wPage=4"
+    ],
+    "hanoverarch4": [
+      "Hanover Royal Music Archive: historical introduction",
+      "Yale University Library",
+      "https://ead-pdfs.library.yale.edu/1034.pdf"
     ]
   },
   "records": [
@@ -2185,10 +2195,12 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "[[victoria|Victoria]] inherited the British throne. Hanover passed to her uncle Ernest Augustus under a different succession system, ending the shared monarchy.",
+          "text": "[[victoria|Victoria]] inherited the British throne. Hanover passed to her uncle [[ernest-hanover]] under a different succession system, ending the shared monarchy.",
           "sources": [
             "vicbio",
-            "hanover3"
+            "hanover3",
+            "hanover1837src",
+            "hanoverarch4"
           ]
         }
       ]
@@ -2983,7 +2995,7 @@
       "id": "modern-monarchy",
       "type": "system",
       "title": "Constitutional monarchy today",
-      "date": "Present",
+      "date": "Modern era (2022–present)",
       "region": "Britain",
       "house": "",
       "volume": 4,
@@ -3803,7 +3815,8 @@
           "text": "After [[william4|William IV]], the crown passed to [[victoria|Victoria]], daughter of the Duke of Kent. Britain's rules allowed her to succeed but Hanover's different rules ended the personal union there.",
           "sources": [
             "vicbio",
-            "hanover3"
+            "hanover3",
+            "hanover1837src"
           ]
         }
       ],
@@ -3821,7 +3834,8 @@
         "charlotte-wales",
         "edward-kent",
         "hanover-separation",
-        "william4"
+        "william4",
+        "ernest-hanover"
       ],
       "investigations": [
         [
@@ -3920,7 +3934,8 @@
         "reform1832",
         "grey-pm",
         "chartism",
-        "william4"
+        "william4",
+        "industrial-britain"
       ],
       "investigations": [
         [
@@ -3952,7 +3967,8 @@
           "text": "[[victoria|Victoria]] did not become ruler of Hanover. Her family connections spread across Europe, but kinship did not automatically confer constitutional authority in another state.",
           "sources": [
             "vicbio",
-            "hanover3"
+            "hanover3",
+            "hanover1837src"
           ]
         }
       ],
@@ -3970,7 +3986,9 @@
         "victoria",
         "albert",
         "hanover-separation",
-        "melbourne"
+        "melbourne",
+        "ernest-hanover",
+        "industrial-britain"
       ],
       "investigations": [
         [
@@ -4915,7 +4933,8 @@
         {
           "text": "Elizabeth became queen while visiting Kenya after her father's death. She returned to Britain as sovereign immediately, rather than waiting for a ceremony.",
           "sources": [
-            "e2access"
+            "e2access",
+            "kenya4"
           ]
         },
         {
@@ -5758,6 +5777,53 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ernest-hanover",
+      "type": "person",
+      "title": "Ernest Augustus, King of Hanover",
+      "date": "1771–1851; king from 1837",
+      "region": "Europe",
+      "house": "hanover",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "Fifth son of [[george3]] and uncle of [[victoria]]. He succeeded William IV in Hanover in 1837 under its separate succession law, ending the personal union with Britain.",
+          "sources": [
+            "hanover1837src",
+            "hanoverarch4"
+          ]
+        }
+      ],
+      "related": [
+        "hanover-separation",
+        "victoria",
+        "william4"
+      ]
+    },
+    {
+      "id": "industrial-britain",
+      "type": "event",
+      "title": "Industrial growth and changing society",
+      "date": "18th–19th centuries",
+      "region": "Britain",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "Industrial production and urban growth changed Britain's economy and society. Towns that expanded rapidly often lacked representation proportionate to their population, contributing to the pressure for parliamentary reform.",
+          "sources": [
+            "g2bio",
+            "vicbio",
+            "reform1832src"
+          ]
+        }
+      ],
+      "related": [
+        "reform1832",
+        "chartism",
+        "victoria"
+      ]
     }
   ],
   "edges": [
@@ -6088,6 +6154,22 @@
       "sources": [
         "g2bio",
         "culloden4"
+      ]
+    },
+    {
+      "parent": "george3",
+      "child": "ernest-hanover",
+      "sources": [
+        "hanover1837src",
+        "hanoverarch4"
+      ]
+    },
+    {
+      "parent": "charlotte-mecklenburg",
+      "child": "ernest-hanover",
+      "sources": [
+        "hanoverarch4",
+        "g3bio"
       ]
     }
   ],
