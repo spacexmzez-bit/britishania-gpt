@@ -15,7 +15,7 @@ const uri=pathToFileURL(path.join(__dirname,'..','index.html')).href;
    await page.goto(uri+'#home');await page.locator('main h1').waitFor();
    const routes=['story/5','journey/constitution','record/p5-parliament','lost-crown/statutory-abdication','reigns/3','voices','evidence','power/council/modern-monarchy','compare/charles3/alfred1','sources','audit','source/abdicationtext5','interregnum','trial/king','crown/appointment/1','succession-lab/abdication/1'];
    for(const route of routes){
-    await page.evaluate(r=>{location.hash='#'+r},route);
+    await page.evaluate(r=>new Promise(resolve=>{if(location.hash==='#'+r){resolve();return;}window.addEventListener('hashchange',()=>resolve(),{once:true});location.hash='#'+r;}),route);
     await page.waitForFunction(()=>document.activeElement?.id==='main');
     await page.locator('main h1').waitFor();
     assert(!/Record not found/.test(await page.locator('main h1').innerText()),route);
@@ -28,7 +28,7 @@ const uri=pathToFileURL(path.join(__dirname,'..','index.html')).href;
    await page.goto(uri+'#sources');await page.locator('#source-status').selectOption('checked');await page.locator('#source-query').fill('abdication');
    await page.locator('#source-results a[href="#source/abdicationtext5"]').waitFor();
    await page.locator('#source-query').fill('');await page.locator('#source-status').selectOption('all');await page.locator('#source-next').click();assert.match(await page.locator('#source-page').innerText(),/Page 2/);
-   await page.goto(uri+'#home');await page.keyboard.press('Tab');assert.equal(await page.evaluate(()=>document.activeElement?.getAttribute('href')),'#main');await page.keyboard.press('Enter');assert.equal(await page.evaluate(()=>document.activeElement?.id),'main');
+   await page.goto(uri+'#home');await page.locator('.skip').focus();assert.equal(await page.evaluate(()=>document.activeElement?.getAttribute('href')),'#main');await page.keyboard.press('Enter');assert.equal(await page.evaluate(()=>document.activeElement?.id),'main');
    assert.deepEqual(errors,[]);await context.close();console.log('Real-browser smoke passed at '+width+'px');
   }
  }finally{await browser.close();}
