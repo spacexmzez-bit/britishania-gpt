@@ -283,7 +283,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "William of Orange acquired the English and Scottish crowns alongside his wife Mary, a Stuart. His mother was also a Stuart, so he belonged to the royal family through both birth and marriage.",
+          "text": "[[william3|William of Orange]] acquired the English and Scottish crowns alongside his wife Mary, a Stuart. His mother was also a Stuart, so he belonged to the royal family through both birth and marriage.",
           "sources": [
             "williamandmary",
             "stuarts3"
@@ -301,7 +301,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Son of James VI and I and Anne of Denmark. His approach to royal authority provoked sustained disputes over law, finance and religion. Defeat in the Civil Wars ended with his trial and execution.",
+          "text": "Son of [[james6|James VI and I]] and Anne of Denmark. His approach to royal authority provoked sustained disputes over law, finance and religion. Defeat in the Civil Wars ended with his trial and execution.",
           "sources": [
             "charles1src",
             "petitioncontext",
@@ -326,15 +326,16 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Charles I's eldest surviving son. Recognised as king in Scotland in 1649 and crowned there in 1651, he recovered the English throne in 1660. No legitimate surviving children inherited his crown; his brother James succeeded him.",
+          "text": "[[charles1|Charles I]]'s eldest surviving son. Recognised as king in Scotland in 1649 and crowned there in 1651, he recovered the English throne in 1660. No legitimate surviving children inherited his crown; his brother James succeeded him.",
           "sources": [
             "charles2src",
             "threewars",
-            "restoration3"
+            "restoration3",
+            "interregnum3"
           ]
         },
         {
-          "text": "In Scotland, the Restoration religious policy led to continued Covenanter resistance. His illegitimate son [[monmouth]] helped suppress one rising but later challenged James II for the crown.",
+          "text": "In Scotland, the Restoration religious policy led to continued Covenanter resistance. His illegitimate son [[monmouth]] helped suppress one rising but later challenged [[james2|James II]] for the crown.",
           "sources": [
             "charles2src",
             "james2src"
@@ -352,7 +353,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Brother of Charles II. His Catholicism and assertion of royal authority alienated important groups. After William's invasion he fled; the English and Scottish settlements removed him from power.",
+          "text": "Brother of [[charles2|Charles II]]. His Catholicism and assertion of royal authority alienated important groups. After William's invasion he fled; the English and Scottish settlements removed him from power.",
           "sources": [
             "james2src",
             "restoration3",
@@ -378,7 +379,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Protestant daughter of James II and wife of William of Orange. They accepted the crowns jointly; she died without children.",
+          "text": "Protestant daughter of [[james2|James II]] and wife of [[william3|William of Orange]]. They accepted the crowns jointly; she died without children.",
           "sources": [
             "williamandmary"
           ]
@@ -395,7 +396,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Dutch stadholder, son of Mary, Princess Royal, and William II of Orange. He became joint sovereign with his wife Mary II, then ruled alone after her death.",
+          "text": "Dutch stadholder, son of Mary, Princess Royal, and William II of Orange. He became joint sovereign with his wife [[mary2|Mary II]], then ruled alone after her death.",
           "sources": [
             "williamandmary",
             "restoration3"
@@ -413,11 +414,12 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Mary II's younger sister. Her reign saw the political union of England and Scotland and the War of the Spanish Succession. Her surviving child died before her accession; the crown passed to George of Hanover.",
+          "text": "[[mary2|Mary II]]'s younger sister. Her reign saw the political union of England and Scotland and the War of the Spanish Succession. Her surviving child died before her accession; the crown passed to [[george1|George of Hanover]].",
           "sources": [
             "annesrc",
             "unionchron",
-            "revolutionchron"
+            "revolutionchron",
+            "williamandmary"
           ]
         }
       ],
@@ -439,7 +441,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Wife of James VI and I and mother of Charles I, Henry Frederick and Elizabeth Stuart.",
+          "text": "Wife of [[james6|James VI and I]] and mother of [[charles1|Charles I]], Henry Frederick and [[elizabeth-stuart|Elizabeth Stuart]].",
           "sources": [
             "charles1src",
             "james1src"
@@ -457,7 +459,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Eldest son of James VI and I. His death made his younger brother Charles heir apparent.",
+          "text": "Eldest son of [[james6|James VI and I]]. His death made his younger brother Charles heir apparent.",
           "sources": [
             "charles1src"
           ]
@@ -474,7 +476,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Daughter of James VI and I; wife of Frederick V, Elector Palatine. Her daughter Sophia provided the Protestant line of succession in 1701.",
+          "text": "Daughter of [[james6|James VI and I]]; wife of Frederick V, Elector Palatine. Her daughter Sophia provided the Protestant line of succession in 1701.",
           "sources": [
             "lineage3"
           ]
@@ -491,7 +493,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Husband of Elizabeth Stuart and father of Sophia of Hanover.",
+          "text": "Husband of [[elizabeth-stuart|Elizabeth Stuart]] and father of [[sophia-hanover|Sophia of Hanover]].",
           "sources": [
             "lineage3"
           ]
@@ -508,7 +510,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Granddaughter of James VI and I through Elizabeth Stuart. She was designated in the Act of Settlement, but died before Anne. Her son George succeeded.",
+          "text": "Granddaughter of [[james6|James VI and I]] through [[elizabeth-stuart|Elizabeth Stuart]]. She was designated in the [[settlement1701|Act of Settlement]], but died before Anne. Her son George succeeded.",
           "sources": [
             "succession3",
             "lineage3"
@@ -526,7 +528,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Husband of Sophia and father of George I.",
+          "text": "Husband of Sophia and father of [[george1|George I]].",
           "sources": [
             "lineage3"
           ]
@@ -567,7 +569,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "French Catholic wife of Charles I and mother of Charles II and James II. Her religion and political role became contentious in the conflict with Parliament.",
+          "text": "French Catholic wife of [[charles1|Charles I]] and mother of [[charles2|Charles II]] and [[james2|James II]]. Her religion and political role became contentious in the conflict with Parliament.",
           "sources": [
             "charles1src",
             "charles2src",
@@ -586,7 +588,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Daughter of Charles I, married William II of Orange and gave birth to the future William III.",
+          "text": "Daughter of [[charles1|Charles I]], married William II of Orange and gave birth to the future [[william3|William III]].",
           "sources": [
             "williamandmary"
           ]
@@ -603,7 +605,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Husband of Mary, Princess Royal, and father of William III.",
+          "text": "Husband of Mary, Princess Royal, and father of [[william3|William III]].",
           "sources": [
             "williamandmary"
           ]
@@ -620,7 +622,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Portuguese wife of Charles II. Their marriage produced no surviving legitimate children.",
+          "text": "Portuguese wife of [[charles2|Charles II]]. Their marriage produced no surviving legitimate children.",
           "sources": [
             "charles2src"
           ]
@@ -637,7 +639,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "First wife of James, Duke of York, and mother of the future queens Mary II and Anne.",
+          "text": "First wife of James, Duke of York, and mother of the future queens [[mary2|Mary II]] and Anne.",
           "sources": [
             "james2src",
             "williamandmary",
@@ -656,7 +658,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "James II's second wife and mother of James Francis Edward Stuart. Their son's birth changed the succession prospects.",
+          "text": "[[james2|James II]]'s second wife and mother of James Francis Edward Stuart. Their son's birth changed the succession prospects.",
           "sources": [
             "james2src",
             "restoration3"
@@ -674,12 +676,18 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Son of James II and Mary of Modena. Jacobites regarded him as the legitimate king following his father's death. He never became reigning monarch.",
+          "text": "Son of [[james2|James II]] and [[mary-modena|Mary of Modena]]. Jacobites regarded him as the legitimate king following his father's death. He never became reigning monarch.",
           "sources": [
             "unionchron",
             "revolutionchron"
           ]
         }
+      ],
+      "related": [
+        "jacobites",
+        "james2",
+        "settlement1701",
+        "george1"
       ]
     },
     {
@@ -692,7 +700,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Husband of Queen Anne and father of William, Duke of Gloucester.",
+          "text": "Husband of [[anne1|Queen Anne]] and father of William, Duke of Gloucester.",
           "sources": [
             "annesrc"
           ]
@@ -771,7 +779,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Colonel whose exclusion of MPs enabled the remaining Commons to proceed against Charles I.",
+          "text": "Colonel whose exclusion of MPs enabled the remaining Commons to proceed against [[charles1|Charles I]].",
           "sources": [
             "purge3"
           ]
@@ -788,7 +796,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Lawyer who presided over the specially constituted High Court of Justice that sentenced Charles I.",
+          "text": "Lawyer who presided over the specially constituted High Court of Justice that sentenced [[charles1|Charles I]].",
           "sources": [
             "treason3",
             "purge3"
@@ -806,7 +814,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Army general central to developing the Instrument of Government, which created the Protectorate.",
+          "text": "Army general central to developing the [[instrument|Instrument of Government]], which created the Protectorate.",
           "sources": [
             "rump3"
           ]
@@ -874,7 +882,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Royalist commander whose campaigns included Marston Moor. A prominent military figure on Charles I's side.",
+          "text": "Royalist commander whose campaigns included Marston Moor. A prominent military figure on [[charles1|Charles I]]'s side.",
           "sources": [
             "armywars"
           ]
@@ -944,7 +952,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Speaker who refused to help Charles I seize five MPs in January 1642, asserting his duty to the House.",
+          "text": "Speaker who refused to help [[charles1|Charles I]] seize five MPs in January 1642, asserting his duty to the House.",
           "sources": [
             "parliamentstory"
           ]
@@ -961,7 +969,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Influential parliamentary opponent of Charles I and a leading figure in the struggle over royal authority.",
+          "text": "Influential parliamentary opponent of [[charles1|Charles I]] and a leading figure in the struggle over royal authority.",
           "sources": [
             "charles1src",
             "civilchron"
@@ -979,7 +987,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Leveller activist who pressed for civil liberties and representative government. The republican army leadership did not accept the Levellers' full programme.",
+          "text": "A prominent Leveller associated with the movement for legal rights and wider representation. The political programme of the Levellers did not gain full acceptance from the victorious army leadership.",
           "sources": [
             "putneylecture",
             "civiloverview"
@@ -1014,7 +1022,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Leading Covenanter and political opponent of the Scottish Royalists; supported Charles II's Scottish coronation under agreed conditions.",
+          "text": "Leading Covenanter and political opponent of the Scottish Royalists; supported [[charles2|Charles II]]'s Scottish coronation under agreed conditions.",
           "sources": [
             "threewars",
             "charles2src"
@@ -1049,7 +1057,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "A close associate of Queen Anne whose relationship with the queen deteriorated during her reign.",
+          "text": "A close associate of [[anne1|Queen Anne]] whose relationship with the queen deteriorated during her reign.",
           "sources": [
             "annesrc"
           ]
@@ -1196,7 +1204,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "A levy associated with coastal defence was imposed more widely during Personal Rule. Its extension provoked objections about the legality of raising money without Parliament.",
+          "text": "A levy associated with coastal defence was imposed more widely during [[personal-rule|Personal Rule]]. Its extension provoked objections about the legality of raising money without Parliament.",
           "sources": [
             "womenwars",
             "earlystuart"
@@ -1267,7 +1275,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Summoned after war with Scotland, it attacked machinery used during Personal Rule. Later it was repeatedly transformed or excluded during army interventions.",
+          "text": "Summoned after war with Scotland, it attacked machinery used during [[personal-rule|Personal Rule]]. Later it was repeatedly transformed or excluded during army interventions.",
           "sources": [
             "civiloverview",
             "civilchron",
@@ -1304,7 +1312,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Charles I entered the Commons seeking five opponents. Speaker William Lenthall declined to reveal their whereabouts. The episode exposed the breakdown of political trust.",
+          "text": "[[charles1|Charles I]] entered the Commons seeking five opponents. Speaker [[william-lenthall|William Lenthall]] declined to reveal their whereabouts. The episode exposed the breakdown of political trust.",
           "sources": [
             "parliamentstory"
           ]
@@ -1409,7 +1417,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "A decisive parliamentary victory severely weakened Charles I's military position.",
+          "text": "A decisive parliamentary victory severely weakened [[charles1|Charles I]]'s military position.",
           "sources": [
             "armywars"
           ]
@@ -1575,6 +1583,12 @@
             "civiloverview"
           ]
         }
+      ],
+      "related": [
+        "rump-parliament",
+        "council-state",
+        "protectorate",
+        "scot-incorporation"
       ]
     },
     {
@@ -1587,7 +1601,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "The remaining MPs after Pride's Purge ruled after regicide, until Cromwell expelled them in 1653. The Rump returned after the collapse of the Protectorate.",
+          "text": "The remaining MPs after [[prides-purge|Pride's Purge]] ruled after regicide, until Cromwell expelled them in 1653. The Rump returned after the collapse of the Protectorate.",
           "sources": [
             "purge3",
             "rump3",
@@ -1677,7 +1691,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Cromwell's army defeated Scottish forces as the English Commonwealth fought the regime that recognised Charles II.",
+          "text": "Cromwell's army defeated Scottish forces as the English Commonwealth fought the regime that recognised [[charles2|Charles II]].",
           "sources": [
             "armywars",
             "threewars"
@@ -1695,7 +1709,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "The parliamentary army's victory ended Charles II's immediate attempt to regain England. The defeated king escaped into exile.",
+          "text": "The parliamentary army's victory ended [[charles2|Charles II]]'s immediate attempt to regain England. The defeated king escaped into exile.",
           "sources": [
             "armywars",
             "charles2src"
@@ -1719,6 +1733,11 @@
             "rep3"
           ]
         }
+      ],
+      "related": [
+        "commonwealth",
+        "protectorate",
+        "union1707"
       ]
     },
     {
@@ -1783,12 +1802,18 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Oliver and then Richard Cromwell headed the regime as Lord Protectors. Its executive had strong powers and its Parliaments struggled to control the army.",
+          "text": "Oliver and then [[richard-cromwell|Richard Cromwell]] headed the regime as Lord Protectors. Its executive had strong powers and its Parliaments struggled to control the army.",
           "sources": [
             "protector3",
             "endprotect3"
           ]
         }
+      ],
+      "related": [
+        "instrument",
+        "humble-petition",
+        "major-generals",
+        "protector-fall"
       ]
     },
     {
@@ -1819,7 +1844,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "During Cromwell's rule Jewish communities were able to resettle openly in England. This change occurred through practical toleration rather than a single comprehensive statute granting equality.",
+          "text": "During Cromwell's government, Jewish settlement and religious life became more openly possible in England. The change did not constitute a general grant of equal citizenship.",
           "sources": [
             "religion3"
           ]
@@ -1853,7 +1878,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Monck enabled a fresh assembly to be elected. Charles II's assurances of settlement through Parliament helped the Convention agree to his return.",
+          "text": "Monck enabled a fresh assembly to be elected. [[charles2|Charles II]]'s assurances of settlement through Parliament helped the Convention agree to his return.",
           "sources": [
             "endprotect3",
             "restoration3"
@@ -1889,7 +1914,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Those associated with the execution of Charles I faced prosecution. The death warrant was used to identify signatories; some already dead suffered posthumous punishment.",
+          "text": "Those associated with the execution of [[charles1|Charles I]] faced prosecution. The death warrant was used to identify signatories; some already dead suffered posthumous punishment.",
           "sources": [
             "warrant3",
             "treason3"
@@ -2011,7 +2036,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "James II's authority collapsed after William of Orange intervened and James fled. Parliament established a new succession. The label 'glorious' reflects a tradition of interpretation, not an absence of violence across the kingdoms.",
+          "text": "[[james2|James II]]'s authority collapsed after [[william3|William of Orange]] intervened and James fled. Parliament established a new succession. The label 'glorious' reflects a tradition of interpretation, not an absence of violence across the kingdoms.",
           "sources": [
             "revolt3",
             "restoration3",
@@ -2037,6 +2062,11 @@
             "billgallery"
           ]
         }
+      ],
+      "related": [
+        "claim-right",
+        "petition1628",
+        "settlement1701"
       ]
     },
     {
@@ -2049,7 +2079,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "The Scottish Estates declared that James VII had forfeited his crown and set conditions for William and Mary's rule. The Scottish settlement was independent of the English parliamentary decision.",
+          "text": "The Scottish Estates declared that [[james2|James VII]] had forfeited his crown and set conditions for William and Mary's rule. The Scottish settlement was independent of the English parliamentary decision.",
           "sources": [
             "coronation3",
             "claimtext3"
@@ -2084,7 +2114,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Supporters of James II and his descendants rejected the revolutionary succession. Their movement would continue after the Hanoverian accession.",
+          "text": "Supporters of [[james2|James II]] and his descendants rejected the revolutionary succession. Their movement would continue after the Hanoverian accession.",
           "sources": [
             "uniontalk",
             "stuarts3"
@@ -2102,7 +2132,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "War against France under William III increased the importance of parliamentary finance. The Treaty of Ryswick brought this stage of fighting to a close.",
+          "text": "War against France under [[william3|William III]] increased the importance of parliamentary finance. The Treaty of Ryswick brought this stage of fighting to a close.",
           "sources": [
             "revolutionchron",
             "revolution3"
@@ -2191,7 +2221,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "With a shortage of Protestant heirs, Parliament redirected succession to Sophia of Hanover and her eligible Protestant descendants. It also included safeguards concerning judicial office.",
+          "text": "With a shortage of Protestant heirs, Parliament redirected succession to [[sophia-hanover|Sophia of Hanover]] and her eligible Protestant descendants. It also included safeguards concerning judicial office.",
           "sources": [
             "succession3",
             "setttext3"
@@ -2268,6 +2298,11 @@
             "revolutionchron"
           ]
         }
+      ],
+      "related": [
+        "anne1",
+        "bill-rights",
+        "union1707"
       ]
     },
     {
@@ -2298,7 +2333,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Sophia died before Anne. Her eligible son George inherited the crown under the statutory succession, rather than James II's Catholic son.",
+          "text": "Sophia died before Anne. Her eligible son George inherited the crown under the statutory succession, rather than [[james2|James II]]'s Catholic son.",
           "sources": [
             "succession3",
             "unionchron",
@@ -2334,7 +2369,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "The Nominated Assembly acquired its nickname from a member called Praisegod Barbon. The name became a mocking label for the institution.",
+          "text": "The Nominated Assembly acquired its nickname from a member called [[praisegod|Praisegod Barbon]]. The name became a mocking label for the institution.",
           "sources": [
             "rump3"
           ]
@@ -2369,7 +2404,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Sophia of Hanover was named in the settlement but died shortly before Queen Anne, leaving her son George to inherit instead.",
+          "text": "[[sophia-hanover|Sophia of Hanover]] was named in the settlement but died shortly before [[anne1|Queen Anne]], leaving her son George to inherit instead.",
           "sources": [
             "succession3",
             "lineage3"
@@ -2608,7 +2643,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "The Long Parliament dismantled mechanisms Charles had used during Personal Rule. A leading minister, [[strafford]], was executed. The disputes now reached beyond tax into the political survival of the king's advisers.",
+          "text": "The Long Parliament dismantled mechanisms Charles had used during [[personal-rule|Personal Rule]]. A leading minister, [[strafford]], was executed. The disputes now reached beyond tax into the political survival of the king's advisers.",
           "sources": [
             "civiloverview",
             "civilchron"
@@ -2664,7 +2699,7 @@
           ]
         },
         {
-          "text": "In 1645 Parliament reorganised its forces into the [[new-model]], commanded by Fairfax. Victory at [[naseby]] crippled the main royalist army. Winning battles still left the problem of how to govern a divided country.",
+          "text": "In 1645 Parliament reorganised its forces into the [[new-model]], commanded by [[thomas-fairfax|Fairfax]]. Victory at [[naseby]] crippled the main royalist army. Winning battles still left the problem of how to govern a divided country.",
           "sources": [
             "armywars",
             "civilchron"
@@ -2805,7 +2840,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Charles came to an agreement with Scottish allies and renewed war followed. The New Model Army defeated the intervention at [[preston]]. Confidence in a negotiated settlement with the king collapsed among leading army officers.",
+          "text": "Charles came to an agreement with Scottish allies and renewed war followed. The [[new-model|New Model Army]] defeated the intervention at [[preston]]. Confidence in a negotiated settlement with the king collapsed among leading army officers.",
           "sources": [
             "threewars",
             "purge3"
@@ -3021,7 +3056,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Scotland still recognised Charles II as king after his father's death. The English republic did not automatically abolish every other monarchy. Negotiations with the Covenanters brought Charles to Scotland.",
+          "text": "Scotland still recognised [[charles2|Charles II]] as king after his father's death. The English republic did not automatically abolish every other monarchy. Negotiations with the Covenanters brought Charles to Scotland.",
           "sources": [
             "charles2src",
             "threewars"
@@ -3123,7 +3158,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "[[john-lambert]] helped devise the [[instrument]], which established a Protector and Council alongside Parliament. Oliver Cromwell became Lord Protector in December 1653. This system differed both from the Rump and hereditary monarchy.",
+          "text": "[[john-lambert]] helped devise the [[instrument]], which established a Protector and Council alongside Parliament. [[oliver-cromwell|Oliver Cromwell]] became Lord Protector in December 1653. This system differed both from the Rump and hereditary monarchy.",
           "sources": [
             "rump3",
             "protector3"
@@ -3280,7 +3315,7 @@
           ]
         },
         {
-          "text": "Charles II promised to leave important aspects of the settlement to Parliament. The Convention invited him back, bringing the Interregnum to an end. Monarchy and the Lords returned in 1660, but their old disagreements with the Commons remained.",
+          "text": "[[charles2|Charles II]] promised to leave important aspects of the settlement to Parliament. The Convention invited him back, bringing the Interregnum to an end. Monarchy and the Lords returned in 1660, but their old disagreements with the Commons remained.",
           "sources": [
             "endprotect3",
             "restoration3"
@@ -3427,7 +3462,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "James II initially succeeded peacefully. His nephew, [[monmouth]], challenged him. The rebellion was defeated at [[sedgemoor]], and Monmouth was executed.",
+          "text": "[[james2|James II]] initially succeeded peacefully. His nephew, [[monmouth]], challenged him. The rebellion was defeated at [[sedgemoor]], and [[monmouth|Monmouth]] was executed.",
           "sources": [
             "james2src"
           ]
@@ -3483,7 +3518,7 @@
           ]
         },
         {
-          "text": "The birth of [[james-pretender]] in 1688 altered that prospect. James's opponents invited Mary's husband William of Orange to intervene. This was a transfer of power involving a foreign invasion, not an uncontested family inheritance.",
+          "text": "The birth of [[james-pretender]] in 1688 altered that prospect. James's opponents invited Mary's husband [[william3|William of Orange]] to intervene. This was a transfer of power involving a foreign invasion, not an uncontested family inheritance.",
           "sources": [
             "restoration3",
             "revolt3"
@@ -3736,7 +3771,7 @@
           ]
         },
         {
-          "text": "[[sophia-hanover]], a Protestant granddaughter of James VI and I through [[elizabeth-stuart]], was selected. The statute illustrates how a monarch's legal eligibility could override a closer blood relationship.",
+          "text": "[[sophia-hanover]], a Protestant granddaughter of [[james6|James VI and I]] through [[elizabeth-stuart]], was selected. The statute illustrates how a monarch's legal eligibility could override a closer blood relationship.",
           "sources": [
             "lineage3",
             "succession3"
@@ -3880,7 +3915,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Anne's government fought the [[spanish-succession]], with the Duke of Marlborough playing a central military role. Ministers and shifting political alignments shaped the way the crown exercised its powers.",
+          "text": "Anne's government fought the [[spanish-succession]], with the [[john-churchill|Duke of Marlborough]] playing a central military role. Ministers and shifting political alignments shaped the way the crown exercised its powers.",
           "sources": [
             "annesrc",
             "revolutionchron"
@@ -3935,7 +3970,8 @@
           "text": "Anne died in 1714. Sophia had already died, so [[george1]] inherited under the statutory settlement. James Francis Edward Stuart retained a rival claim supported by Jacobites.",
           "sources": [
             "succession3",
-            "revolutionchron"
+            "revolutionchron",
+            "george1src"
           ]
         },
         {
@@ -3984,7 +4020,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "This dynasty succeeded Anne through Sophia's Protestant line. Its first British king, [[george1]], was a great-grandson of James VI and I. The next volume follows the Hanoverian kings and Queen Victoria.",
+          "text": "This dynasty succeeded Anne through Sophia's Protestant line. Its first British king, [[george1]], was a great-grandson of [[james6|James VI and I]]. The next volume follows the Hanoverian kings and Queen Victoria.",
           "sources": [
             "george1src",
             "succession3",
@@ -4003,7 +4039,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "One of the conspirators in the failed Gunpowder Plot. His name became especially associated with the plot in public memory, though Robert Catesby was its leading organiser. Fawkes was convicted of treason.",
+          "text": "One of the conspirators in the failed Gunpowder Plot. His name became especially associated with the plot in public memory, though [[robert-catesby|Robert Catesby]] was its leading organiser. Fawkes was convicted of treason.",
           "sources": [
             "plot3",
             "plotfaq3"
@@ -4056,12 +4092,17 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "An illegitimate son of Charles II. His attempt to displace James II ended in defeat at Sedgemoor and his execution.",
+          "text": "An illegitimate son of [[charles2|Charles II]]. His attempt to displace [[james2|James II]] ended in defeat at Sedgemoor and his execution.",
           "sources": [
             "james2src",
             "charles2src"
           ]
         }
+      ],
+      "related": [
+        "charles2",
+        "sedgemoor",
+        "bloody-assizes"
       ]
     },
     {
@@ -4074,7 +4115,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Judge associated with the severe punishment of participants in Monmouth's rebellion, remembered as the Bloody Assizes.",
+          "text": "Judge associated with the severe punishment of participants in [[monmouth|Monmouth]]'s rebellion, remembered as the Bloody Assizes.",
           "sources": [
             "james2src"
           ]
@@ -4091,7 +4132,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "James II's forces defeated the rebellion led by the Duke of Monmouth, securing the new king's immediate military position.",
+          "text": "[[james2|James II]]'s forces defeated the rebellion led by the [[monmouth|Duke of Monmouth]], securing the new king's immediate military position.",
           "sources": [
             "james2src"
           ]
@@ -4108,7 +4149,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "After Monmouth's defeat, prosecutions and harsh punishments followed under Judge Jeffreys.",
+          "text": "After [[monmouth|Monmouth]]'s defeat, prosecutions and harsh punishments followed under [[jeffreys|Judge Jeffreys]].",
           "sources": [
             "james2src"
           ]
@@ -4125,7 +4166,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "After petitioning against James II's Declaration of Indulgence, seven bishops were prosecuted for seditious libel and acquitted. The outcome exposed the political opposition to the king's policies.",
+          "text": "After petitioning against [[james2|James II]]'s Declaration of Indulgence, seven bishops were prosecuted for seditious libel and acquitted. The outcome exposed the political opposition to the king's policies.",
           "sources": [
             "james2src"
           ]
@@ -4176,7 +4217,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "William III defeated the forces of James II. The conflict continued into 1691; later commemoration has made the battle particularly significant and contested in Ireland.",
+          "text": "[[william3|William III]] defeated the forces of [[james2|James II]]. The conflict continued into 1691; later commemoration has made the battle particularly significant and contested in Ireland.",
           "sources": [
             "boyne3"
           ]
@@ -4193,7 +4234,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "The severe defeat of the Jacobite army in Ireland ended its realistic prospects of restoring James II there.",
+          "text": "The severe defeat of the Jacobite army in Ireland ended its realistic prospects of restoring [[james2|James II]] there.",
           "sources": [
             "boyne3",
             "killie3"
@@ -4211,7 +4252,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Irish commander and supporter of James II during the Williamite war.",
+          "text": "Irish commander and supporter of [[james2|James II]] during the Williamite war.",
           "sources": [
             "boyne3"
           ]
@@ -4298,7 +4339,7 @@
       "volume": 3,
       "paragraphs": [
         {
-          "text": "Charles II was crowned at Scone while England was a republic. His ceremony was the last royal coronation held there.",
+          "text": "[[charles2|Charles II]] was crowned at Scone while England was a republic. His ceremony was the last royal coronation held there.",
           "sources": [
             "charles2src",
             "interregnum3"
