@@ -34,6 +34,12 @@ main[data-theme=court]>.back{display:inline-block;background:#f1e4ca;padding:5px
 main[data-theme=court]>.section:not(.panel),main[data-theme=court]>.actions,main[data-theme=court]>.filters,main[data-theme=court]>.notice,main[data-theme=court]>.stats{background:#f1e4ca;padding:14px;border:1px solid #b99a65}
 main[data-theme=court] .panel,main[data-theme=court] .quiz{border:3px double #b89b67}
 main[data-theme=court] .storybody{border:4px double #b89b67}
+main[data-theme=court] .reading{background:#e5d5b7;padding:clamp(8px,1.5vw,16px);border:1px solid #b99a65}
+main[data-theme=court] .reading>div{min-width:0}
+main[data-theme=court] .pagehead .muted{color:#5e4d3a}
+main[data-theme=court]>.muted{color:#f5e8ce}
+main[data-theme=court]>.linklist{background:#f1e4ca;padding:14px}
+main[data-theme=court]>.back:focus-visible{outline-color:#f3d59a}
 main[data-theme=campaign]{--green:#555c44;--link:#4c5b37;background-color:#dcd8bd;background-image:var(--cloth),var(--paper-grain);border-color:#a69e76}
 main[data-theme=manuscript]{background:#e8dcc1;background-image:var(--paper-grain)}
 .hero{border:5px double #b79a63;border-radius:2px;background-color:#4d5444;background-image:var(--cloth);padding:clamp(22px,5vw,50px);box-shadow:none;gap:20px}
