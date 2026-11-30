@@ -335,6 +335,66 @@
       "The United Kingdom constitution: a mapping exercise",
       "House of Commons Library",
       "https://researchbriefings.files.parliament.uk/documents/CBP-9384/CBP-9384.pdf"
+    ],
+    "trafalgar4": [
+      "Battle of Trafalgar background",
+      "Royal Museums Greenwich",
+      "https://www.rmg.co.uk/stories/maritime-history/battle-trafalgar-background"
+    ],
+    "somme4": [
+      "Battle of the Somme",
+      "National Army Museum",
+      "https://www.nam.ac.uk/explore/battle-somme"
+    ],
+    "ww1archive4": [
+      "First World War",
+      "National Army Museum",
+      "https://www.nam.ac.uk/subjects/first-world-war"
+    ],
+    "ww2archive4": [
+      "Second World War",
+      "National Army Museum",
+      "https://www.nam.ac.uk/subjects/second-world-war"
+    ],
+    "irishconflict4": [
+      "Conflict and the Easter Rising",
+      "UK Parliament",
+      "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativescrutiny/parliamentandireland/overview/towards-home-rule/"
+    ],
+    "treaty1921src": [
+      "The Anglo-Irish Treaty, 1921",
+      "House of Commons Library",
+      "https://commonslibrary.parliament.uk/research-briefings/CBP-9260/"
+    ],
+    "suez4": [
+      "Suez Crisis",
+      "National Army Museum",
+      "https://www.nam.ac.uk/explore/suez-crisis"
+    ],
+    "falklands4": [
+      "The British Army and the Falklands War",
+      "National Army Museum",
+      "https://www.nam.ac.uk/explore/british-army-and-falklands-war"
+    ],
+    "brexit4": [
+      "Brexit timeline",
+      "House of Commons Library",
+      "https://commonslibrary.parliament.uk/research-briefings/cbp-7960/"
+    ],
+    "walesfamily4": [
+      "The Prince of Wales",
+      "Royal Household",
+      "https://www.royal.uk/the-prince-of-wales"
+    ],
+    "princesswales4": [
+      "The Princess of Wales",
+      "Royal Household",
+      "https://www.royal.uk/the-princess-of-wales?m=0&page=1"
+    ],
+    "parliamentoverview4": [
+      "How Parliament works",
+      "UK Parliament",
+      "https://www.parliament.uk/globalassets/about-parliament/how-parliament-works/accessible-resources/how-it-works-e-text-accessible.pdf"
     ]
   },
   "records": [
@@ -348,7 +408,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Edward VII inherited his father's dynastic name. His son George V adopted Windsor in 1917; this was a change of name, not the overthrow of a family.",
+          "text": "[[edward7|Edward VII]] inherited his father's dynastic name. His son [[george5|George V]] adopted Windsor in 1917; this was a change of name, not the overthrow of a family.",
           "sources": [
             "e7bio",
             "windsorbio"
@@ -366,7 +426,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "The reigning family adopted the name Windsor during the First World War. The line continued through George V, Edward VIII, George VI, Elizabeth II and Charles III.",
+          "text": "The reigning family adopted the name Windsor during the First World War. The line continued through [[george5|George V]], [[edward8|Edward VIII]], [[george6|George VI]], [[elizabeth2|Elizabeth II]] and [[charles3|Charles III]].",
           "sources": [
             "windsorbio",
             "c3bio",
@@ -385,7 +445,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Son of George I. His rule survived the final serious Jacobite rising and saw the start of the Seven Years' War.",
+          "text": "Son of [[george1|George I]]. His rule survived the final serious Jacobite rising and saw the start of the Seven Years' War.",
           "sources": [
             "g2bio",
             "culloden4"
@@ -403,11 +463,16 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Grandson of George II through Frederick, Prince of Wales. He took an active interest in ministers and policy; the loss of the American colonies and later illness shaped his long reign.",
+          "text": "Grandson of [[george2|George II]] through [[frederick-wales|Frederick, Prince of Wales]]. He took an active interest in ministers and policy; the loss of the American colonies and later illness shaped his long reign.",
           "sources": [
             "g3bio"
           ]
         }
+      ],
+      "related": [
+        "stamp-act",
+        "regency1811",
+        "george-science"
       ]
     },
     {
@@ -420,7 +485,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Eldest son of George III. Regent from 1811 before inheriting the throne; his only legitimate child died before him.",
+          "text": "Eldest son of [[george3|George III]]. Regent from 1811 before inheriting the throne; his only legitimate child died before him.",
           "sources": [
             "g4bio"
           ]
@@ -437,7 +502,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Younger brother of George IV. A former naval officer, he reigned during the 1832 reform crisis and was succeeded by his niece Victoria.",
+          "text": "Younger brother of [[george4|George IV]]. A former naval officer, he reigned during the 1832 reform crisis and was succeeded by his niece [[victoria|Victoria]].",
           "sources": [
             "w4bio",
             "vicbio"
@@ -455,11 +520,17 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Granddaughter of George III through the Duke of Kent. Her reign encompassed industrialisation, political reform and imperial expansion. Albert, her husband, died in 1861.",
+          "text": "Granddaughter of [[george3|George III]] through the Duke of Kent. Her reign encompassed industrialisation, political reform and imperial expansion. Albert, her husband, died in 1861.",
           "sources": [
             "vicbio"
           ]
         }
+      ],
+      "related": [
+        "hanover-separation",
+        "albert",
+        "raj",
+        "edward7"
       ]
     },
     {
@@ -472,7 +543,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Son of Victoria and Prince Albert. After decades as heir, he became king in 1901, beginning a new dynastic designation.",
+          "text": "Son of [[victoria|Victoria]] and [[albert|Prince Albert]]. After decades as heir, he became king in 1901, beginning a new dynastic designation.",
           "sources": [
             "e7bio",
             "windsorbio"
@@ -490,7 +561,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Son of Edward VII. His reign included world war, constitutional reform, the breakup of the union with most of Ireland, and the emergence of autonomous Dominions. The family's name changed in 1917.",
+          "text": "Son of [[edward7|Edward VII]]. His reign included world war, constitutional reform, the breakup of the union with most of Ireland, and the emergence of autonomous Dominions. The family's name changed in 1917.",
           "sources": [
             "g5bio",
             "windsorbio",
@@ -509,12 +580,17 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Eldest son of George V. He gave up his throne after a constitutional crisis over his proposed marriage to Wallis Simpson. He was never crowned.",
+          "text": "Eldest son of [[george5|George V]]. He gave up his throne after a constitutional crisis over his proposed marriage to [[wallis|Wallis Simpson]]. He was never crowned.",
           "sources": [
             "e8bio",
             "demise4"
           ]
         }
+      ],
+      "related": [
+        "abdication1936",
+        "uncrowned-edward",
+        "george6"
       ]
     },
     {
@@ -527,7 +603,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Younger brother of Edward VIII. He became king through abdication and served as national figurehead during the Second World War, while ministers directed government.",
+          "text": "Younger brother of [[edward8|Edward VIII]]. He became king through abdication and served as national figurehead during the Second World War, while ministers directed government.",
           "sources": [
             "g6bio",
             "royalrole4"
@@ -545,7 +621,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Eldest daughter of George VI and Queen Elizabeth. Her seventy-year reign encompassed decolonisation and major changes in political institutions and mass communication.",
+          "text": "Eldest daughter of [[george6|George VI]] and Queen Elizabeth. Her seventy-year reign encompassed decolonisation and major changes in political institutions and mass communication.",
           "sources": [
             "e2access",
             "e2jub",
@@ -565,13 +641,19 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Eldest son of Elizabeth II and Prince Philip. He succeeded on 8 September 2022. His head-of-state duties are distinct from the responsibilities of elected government.",
+          "text": "Eldest son of [[elizabeth2|Elizabeth II]] and [[philip|Prince Philip]]. He succeeded on 8 September 2022. His head-of-state duties are distinct from the responsibilities of elected government.",
           "sources": [
             "c3bio",
             "royalrole4",
             "access4"
           ]
         }
+      ],
+      "related": [
+        "modern-monarchy",
+        "accession2022",
+        "coronation2023",
+        "william-wales"
       ]
     },
     {
@@ -584,7 +666,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Wife of George I, imprisoned after their marriage broke down; mother of George II.",
+          "text": "Wife of [[george1|George I]], imprisoned after their marriage broke down; mother of [[george2|George II]].",
           "sources": [
             "george1src",
             "g2bio"
@@ -602,7 +684,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Wife of George II and mother of Frederick, Prince of Wales; influential at court.",
+          "text": "Wife of [[george2|George II]] and mother of [[frederick-wales|Frederick, Prince of Wales]]; influential at court.",
           "sources": [
             "g2bio"
           ]
@@ -619,7 +701,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Son of George II and father of George III. He died nine years before his father.",
+          "text": "Son of [[george2|George II]] and father of [[george3|George III]]. He died nine years before his father.",
           "sources": [
             "g2bio",
             "g3bio"
@@ -637,7 +719,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Wife of Frederick and mother of George III.",
+          "text": "Wife of Frederick and mother of [[george3|George III]].",
           "sources": [
             "g3bio"
           ]
@@ -654,7 +736,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Wife of George III; the couple had fifteen children.",
+          "text": "Wife of [[george3|George III]]; the couple had fifteen children.",
           "sources": [
             "g3bio",
             "coronarchive4"
@@ -672,7 +754,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Fourth son of George III and father of Victoria. He died shortly after her birth.",
+          "text": "Fourth son of [[george3|George III]] and father of [[victoria|Victoria]]. He died shortly after her birth.",
           "sources": [
             "vicbio"
           ]
@@ -689,7 +771,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Mother of Queen Victoria and wife of the Duke of Kent.",
+          "text": "Mother of [[victoria|Queen Victoria]] and wife of the [[edward-kent|Duke of Kent]].",
           "sources": [
             "vicbio"
           ]
@@ -706,7 +788,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Wife of George IV and mother of Princess Charlotte. Their marriage ended in estrangement.",
+          "text": "Wife of [[george4|George IV]] and mother of Princess Charlotte. Their marriage ended in estrangement.",
           "sources": [
             "g4bio"
           ]
@@ -723,7 +805,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Only legitimate child of George IV. Her death before her father altered the succession.",
+          "text": "Only legitimate child of [[george4|George IV]]. Her death before her father altered the succession.",
           "sources": [
             "g4bio"
           ]
@@ -740,7 +822,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Consort of William IV; none of their children survived infancy.",
+          "text": "Consort of [[william4|William IV]]; none of their children survived infancy.",
           "sources": [
             "w4bio"
           ]
@@ -757,7 +839,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Victoria's husband and father of Edward VII. He was an important adviser to the queen and supported cultural and scientific projects.",
+          "text": "[[victoria|Victoria]]'s husband and father of [[edward7|Edward VII]]. He was an important adviser to the queen and supported cultural and scientific projects.",
           "sources": [
             "vicbio",
             "e7bio"
@@ -775,7 +857,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Wife of Edward VII and mother of George V.",
+          "text": "Wife of [[edward7|Edward VII]] and mother of [[george5|George V]].",
           "sources": [
             "e7bio",
             "coronarchive4"
@@ -793,7 +875,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Wife of George V and mother of Edward VIII and George VI.",
+          "text": "Wife of [[george5|George V]] and mother of [[edward8|Edward VIII]] and [[george6|George VI]].",
           "sources": [
             "g5bio",
             "e2early"
@@ -811,7 +893,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "American woman whose intended marriage to Edward VIII became the centre of the abdication crisis; married him in 1937.",
+          "text": "American woman whose intended marriage to [[edward8|Edward VIII]] became the centre of the abdication crisis; married him in 1937.",
           "sources": [
             "e8bio"
           ]
@@ -828,7 +910,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Wife of George VI and mother of Elizabeth II and Princess Margaret.",
+          "text": "Wife of [[george6|George VI]] and mother of [[elizabeth2|Elizabeth II]] and Princess Margaret.",
           "sources": [
             "g6bio",
             "qmum4"
@@ -846,7 +928,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Younger sister of Elizabeth II and daughter of George VI.",
+          "text": "Younger sister of [[elizabeth2|Elizabeth II]] and daughter of [[george6|George VI]].",
           "sources": [
             "qmum4"
           ]
@@ -863,7 +945,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Husband of Elizabeth II and father of Charles III; served in the Royal Navy and supported the queen as consort.",
+          "text": "Husband of [[elizabeth2|Elizabeth II]] and father of [[charles3|Charles III]]; served in the Royal Navy and supported the queen as consort.",
           "sources": [
             "philip4",
             "c3bio"
@@ -898,7 +980,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Wife of Charles III, crowned alongside him in 2023.",
+          "text": "Wife of [[charles3|Charles III]], crowned alongside him in 2023.",
           "sources": [
             "c3bio",
             "coronmusic4"
@@ -919,7 +1001,9 @@
           "text": "Elder son of Charles and Diana; heir apparent under current succession law.",
           "sources": [
             "c3bio",
-            "succession4"
+            "succession4",
+            "walesfamily4",
+            "princesswales4"
           ]
         }
       ]
@@ -937,7 +1021,9 @@
           "text": "Wife of William and mother of George, Charlotte and Louis.",
           "sources": [
             "royalsucc4",
-            "coronfacts4"
+            "coronfacts4",
+            "walesfamily4",
+            "princesswales4"
           ]
         }
       ]
@@ -973,7 +1059,9 @@
           "text": "Eldest child of William and Catherine, born after the cutoff for equal primogeniture.",
           "sources": [
             "royalsucc4",
-            "succession4"
+            "succession4",
+            "walesfamily4",
+            "princesswales4"
           ]
         }
       ]
@@ -991,7 +1079,9 @@
           "text": "Second child of William and Catherine; remains ahead of her younger brother under the revised succession law.",
           "sources": [
             "royalsucc4",
-            "succession4"
+            "succession4",
+            "walesfamily4",
+            "princesswales4"
           ]
         }
       ]
@@ -1009,7 +1099,9 @@
           "text": "Third child of William and Catherine.",
           "sources": [
             "royalsucc4",
-            "succession4"
+            "succession4",
+            "walesfamily4",
+            "princesswales4"
           ]
         }
       ]
@@ -1042,7 +1134,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Son of George II who commanded the government army at Culloden; subsequent repression damaged his reputation.",
+          "text": "Son of [[george2|George II]] who commanded the government army at Culloden; subsequent repression damaged his reputation.",
           "sources": [
             "culloden4",
             "g2bio"
@@ -1096,7 +1188,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Prime minister during the French revolutionary wars and the union with Ireland; disputed Catholic emancipation with George III.",
+          "text": "Prime minister during the French revolutionary wars and the union with Ireland; disputed Catholic emancipation with [[george3|George III]].",
           "sources": [
             "g3bio",
             "pmindex4"
@@ -1186,7 +1278,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Mentor to the young Queen Victoria during her early reign.",
+          "text": "Mentor to the young [[victoria|Queen Victoria]] during her early reign.",
           "sources": [
             "vicbio",
             "pmindex4"
@@ -1313,7 +1405,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "East India Company military and political figure associated with the establishment of British power in Bengal.",
+          "text": "[[east-india-rule|East India Company]] military and political figure associated with the establishment of British power in Bengal.",
           "sources": [
             "g2bio",
             "sevenyears4"
@@ -1331,7 +1423,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "British commander at Quebec during the Seven Years' War.",
+          "text": "British commander at [[quebec|Quebec]] during the Seven Years' War.",
           "sources": [
             "g2bio",
             "sevenyears4"
@@ -1486,7 +1578,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Prime minister at the time of Edward VIII's abdication.",
+          "text": "Prime minister at the time of [[edward8|Edward VIII]]'s abdication.",
           "sources": [
             "e8bio",
             "pmindex4"
@@ -1504,7 +1596,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Wartime prime minister who worked with George VI; returned to office before Elizabeth II's accession.",
+          "text": "Wartime prime minister who worked with [[george6|George VI]]; returned to office before [[elizabeth2|Elizabeth II]]'s accession.",
           "sources": [
             "g6bio",
             "e2access",
@@ -1560,7 +1652,8 @@
         {
           "text": "Britain's first woman prime minister; led the government during the Falklands War.",
           "sources": [
-            "pmindex4"
+            "pmindex4",
+            "falklands4"
           ]
         }
       ]
@@ -1594,7 +1687,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Supporters of James Francis Edward Stuart challenged the Hanoverian succession but failed to restore the Stuarts.",
+          "text": "Supporters of [[james-pretender|James Francis Edward Stuart]] challenged the Hanoverian succession but failed to restore the Stuarts.",
           "sources": [
             "george1src",
             "hanover3"
@@ -1612,7 +1705,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Speculation collapsed after a share-price boom in the South Sea Company. Walpole helped stabilise government finances.",
+          "text": "Speculation collapsed after a share-price boom in the South Sea Company. [[walpole|Walpole]] helped stabilise government finances.",
           "sources": [
             "george1src",
             "walpole4"
@@ -1649,7 +1742,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "George II participated in the allied victory against France; the last British monarch to accompany troops into battle.",
+          "text": "[[george2|George II]] participated in the allied victory against France; the last British monarch to accompany troops into battle.",
           "sources": [
             "g2bio"
           ]
@@ -1666,7 +1759,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Charles Edward Stuart's campaign gained followers but ended in defeat at Culloden; subsequent repression affected Highland communities.",
+          "text": "[[charles-edward|Charles Edward Stuart]]'s campaign gained followers but ended in defeat at Culloden; subsequent repression affected Highland communities.",
           "sources": [
             "culloden4"
           ]
@@ -1734,7 +1827,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Clive's victory helped establish East India Company political dominance in Bengal.",
+          "text": "Clive's victory helped establish [[east-india-rule|East India Company]] political dominance in Bengal.",
           "sources": [
             "sevenyears4",
             "g2bio"
@@ -1911,7 +2004,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Britain fought France in changing coalitions; the final defeat of Napoleon came in 1815.",
+          "text": "Britain fought France in changing coalitions; the final defeat of [[napoleon|Napoleon]] came in 1815.",
           "sources": [
             "waterloo4",
             "g3bio"
@@ -1983,7 +2076,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "George III's illness led Parliament to provide for his eldest son to act as Regent, performing royal duties while his father remained king.",
+          "text": "[[george3|George III]]'s illness led Parliament to provide for his eldest son to act as Regent, performing royal duties while his father remained king.",
           "sources": [
             "g4bio",
             "g3bio"
@@ -2001,7 +2094,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "A coalition including Wellington's multinational army and Prussian forces defeated Napoleon, whose final attempt to regain power failed.",
+          "text": "A coalition including [[wellington|Wellington]]'s multinational army and Prussian forces defeated [[napoleon|Napoleon]], whose final attempt to regain power failed.",
           "sources": [
             "waterloo4"
           ]
@@ -2072,7 +2165,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Victoria inherited the British throne. Hanover passed to her uncle Ernest Augustus under a different succession system, ending the shared monarchy.",
+          "text": "[[victoria|Victoria]] inherited the British throne. Hanover passed to her uncle Ernest Augustus under a different succession system, ending the shared monarchy.",
           "sources": [
             "vicbio",
             "hanover3"
@@ -2246,7 +2339,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "The imperial title formalised Victoria's ceremonial role in Britain's rule of India.",
+          "text": "The imperial title formalised [[victoria|Victoria]]'s ceremonial role in Britain's rule of India.",
           "sources": [
             "vicbio"
           ]
@@ -2331,7 +2424,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "The Lords' opposition to a budget proposed by Lloyd George prompted elections and a constitutional struggle over the upper chamber's power.",
+          "text": "The Lords' opposition to a budget proposed by [[lloyd-george|Lloyd George]] prompted elections and a constitutional struggle over the upper chamber's power.",
           "sources": [
             "parlacts4"
           ]
@@ -2366,10 +2459,11 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "The United Kingdom and empire fought with allies against the Central Powers. Ministers and military commanders directed the war while George V carried out public and constitutional duties.",
+          "text": "The United Kingdom and empire fought with allies against the Central Powers. Ministers and military commanders directed the war while [[george5|George V]] carried out public and constitutional duties.",
           "sources": [
             "windsorbio",
-            "g5bio"
+            "g5bio",
+            "ww1archive4"
           ]
         }
       ]
@@ -2384,7 +2478,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "George V changed the family's official name from Saxe-Coburg-Gotha to Windsor in the wartime context of anti-German sentiment.",
+          "text": "[[george5|George V]] changed the family's official name from Saxe-Coburg-Gotha to Windsor in the wartime context of anti-German sentiment.",
           "sources": [
             "windsorbio",
             "g5bio"
@@ -2457,7 +2551,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Ramsay MacDonald formed a Labour government under George V, demonstrating that the monarchy could work with a new governing party.",
+          "text": "[[macdonald|Ramsay MacDonald]] formed a Labour government under [[george5|George V]], demonstrating that the monarchy could work with a new governing party.",
           "sources": [
             "g5bio",
             "pmindex4"
@@ -2475,7 +2569,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "A major industrial dispute during George V's reign put national institutions under pressure.",
+          "text": "A major industrial dispute during [[george5|George V]]'s reign put national institutions under pressure.",
           "sources": [
             "g5bio"
           ]
@@ -2529,7 +2623,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Edward VIII's proposed marriage provoked opposition from ministers and concerns across the Dominions. Parliament gave legal effect to his abdication on 11 December, and his brother became George VI.",
+          "text": "[[edward8|Edward VIII]]'s proposed marriage provoked opposition from ministers and concerns across the Dominions. Parliament gave legal effect to his abdication on 11 December, and his brother became [[george6|George VI]].",
           "sources": [
             "e8bio",
             "demise4",
@@ -2566,10 +2660,11 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Britain and its allies fought the Axis powers. George VI and Queen Elizabeth undertook wartime engagements and the Cabinet directed policy and defence.",
+          "text": "Britain and its allies fought the Axis powers. [[george6|George VI]] and Queen Elizabeth undertook wartime engagements and the Cabinet directed policy and defence.",
           "sources": [
             "g6bio",
-            "windsorbio"
+            "windsorbio",
+            "ww2archive4"
           ]
         }
       ]
@@ -2584,7 +2679,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "George VI instituted civilian bravery awards in recognition of courage during wartime.",
+          "text": "[[george6|George VI]] instituted civilian bravery awards in recognition of courage during wartime.",
           "sources": [
             "g6bio"
           ]
@@ -2689,7 +2784,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Elizabeth became queen upon George VI's death while visiting Kenya; the ceremony of coronation came later.",
+          "text": "Elizabeth became queen upon [[george6|George VI]]'s death while visiting Kenya; the ceremony of coronation came later.",
           "sources": [
             "e2access"
           ]
@@ -2706,7 +2801,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Elizabeth II's coronation was televised, bringing the ceremony to a broad audience. It did not create her legal right to the throne.",
+          "text": "[[elizabeth2|Elizabeth II]]'s coronation was televised, bringing the ceremony to a broad audience. It did not create her legal right to the throne.",
           "sources": [
             "e2access",
             "windsorbio"
@@ -2857,6 +2952,11 @@
             "royalsucc4"
           ]
         }
+      ],
+      "related": [
+        "settlement1701",
+        "charlotte-windsor",
+        "louis-wales"
       ]
     },
     {
@@ -2876,6 +2976,12 @@
             "prerogative4"
           ]
         }
+      ],
+      "related": [
+        "pm-appointment",
+        "royal-prerogative",
+        "royal-assent",
+        "commonwealth-realms"
       ]
     },
     {
@@ -2979,7 +3085,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "George II was the last British sovereign to fight alongside his troops, at Dettingen.",
+          "text": "[[george2|George II]] was the last British sovereign to fight alongside his troops, at Dettingen.",
           "sources": [
             "g2bio"
           ]
@@ -2996,7 +3102,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "George III studied science and recorded observations of the transit of Venus; surviving instruments and papers document these interests.",
+          "text": "[[george3|George III]] studied science and recorded observations of the transit of Venus; surviving instruments and papers document these interests.",
           "sources": [
             "scienceg3"
           ]
@@ -3013,7 +3119,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Edward VIII reigned for less than a year without a coronation. He was legally king nonetheless.",
+          "text": "[[edward8|Edward VIII]] reigned for less than a year without a coronation. He was legally king nonetheless.",
           "sources": [
             "e8bio",
             "access4"
@@ -3031,7 +3137,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "George V delivered the first royal Christmas broadcast, beginning a tradition later adapted for television and other media.",
+          "text": "[[george5|George V]] delivered the first royal Christmas broadcast, beginning a tradition later adapted for television and other media.",
           "sources": [
             "g5bio",
             "christmas4",
@@ -3050,7 +3156,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Sharing Charles III as sovereign does not make an independent Commonwealth realm part of the United Kingdom.",
+          "text": "Sharing [[charles3|Charles III]] as sovereign does not make an independent Commonwealth realm part of the United Kingdom.",
           "sources": [
             "moderncommon4"
           ]
@@ -3124,7 +3230,7 @@
           ]
         },
         {
-          "text": "Walpole's position helps explain [[cabinet-rise]]. There was not yet a modern statutory office with a fixed constitutional job description. Ministers depended both on royal favour and political support in the Commons.",
+          "text": "[[walpole|Walpole]]'s position helps explain [[cabinet-rise]]. There was not yet a modern statutory office with a fixed constitutional job description. Ministers depended both on royal favour and political support in the Commons.",
           "sources": [
             "walpole4",
             "george1src"
@@ -3221,7 +3327,7 @@
           ]
         },
         {
-          "text": "Defeat at [[culloden]] by Cumberland's army ended the immediate challenge. The state's subsequent repression of Highland communities became a lasting part of the conflict's memory.",
+          "text": "Defeat at [[culloden]] by [[cumberland|Cumberland]]'s army ended the immediate challenge. The state's subsequent repression of Highland communities became a lasting part of the conflict's memory.",
           "sources": [
             "culloden4"
           ]
@@ -3271,7 +3377,7 @@
           ]
         },
         {
-          "text": "Victories at Plassey and Quebec helped expand British power. Expansion also depended on local allies, companies and the dispossession of people living in contested territories.",
+          "text": "Victories at [[plassey|Plassey]] and [[quebec|Quebec]] helped expand British power. Expansion also depended on local allies, companies and the dispossession of people living in contested territories.",
           "sources": [
             "sevenyears4",
             "g2bio"
@@ -3371,7 +3477,7 @@
           ]
         },
         {
-          "text": "French intervention and the surrender at Yorktown weakened Britain's position. The peace of 1783 recognised independence, a major loss of territory but not an end to the monarchy in Britain.",
+          "text": "French intervention and the surrender at [[yorktown|Yorktown]] weakened Britain's position. The peace of 1783 recognised independence, a major loss of territory but not an end to the monarchy in Britain.",
           "sources": [
             "americanb4",
             "g3bio"
@@ -3472,7 +3578,7 @@
           ]
         },
         {
-          "text": "The union did not resolve religious exclusion. George III opposed Catholic emancipation at this stage, leading to Pitt's resignation. Campaigns over the union and equality continued.",
+          "text": "The union did not resolve religious exclusion. [[george3|George III]] opposed Catholic emancipation at this stage, leading to Pitt's resignation. Campaigns over the union and equality continued.",
           "sources": [
             "g3bio",
             "ireland4"
@@ -3506,6 +3612,55 @@
       ]
     },
     {
+      "id": "p4-trafalgar",
+      "type": "story",
+      "title": "A naval victory does not end the war",
+      "date": "1805",
+      "region": "Europe",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "The conflict between Britain and [[napoleon|Napoleon]] was fought at sea as well as on land. At [[trafalgar]], [[nelson|Nelson]]'s fleet defeated the combined French and Spanish fleet.",
+          "sources": [
+            "trafalgar4"
+          ]
+        },
+        {
+          "text": "[[nelson|Nelson]]'s death became part of the battle's public memory. The victory reinforced British naval power, but fighting continued until [[napoleon|Napoleon]]'s final defeat a decade later.",
+          "sources": [
+            "trafalgar4",
+            "waterloo4"
+          ]
+        }
+      ],
+      "quiz": {
+        "question": "Did Trafalgar immediately end the Napoleonic wars?",
+        "choices": [
+          "Yes",
+          "No",
+          "It ended the American war"
+        ],
+        "correct": 1,
+        "explanation": "The land conflict continued until 1815."
+      },
+      "related": [
+        "trafalgar",
+        "nelson",
+        "napoleonic-wars"
+      ],
+      "investigations": [
+        [
+          "Explore Battle of Trafalgar",
+          "trafalgar"
+        ],
+        [
+          "Explore Horatio Nelson",
+          "nelson"
+        ]
+      ]
+    },
+    {
       "id": "p4-slavery",
       "type": "story",
       "title": "The campaign against slavery",
@@ -3515,7 +3670,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "The empire profited from the [[slave-trade]]. Formerly enslaved writers such as Equiano, organisers and petitioners helped mobilise opposition. Parliament prohibited the British trade in 1807.",
+          "text": "The empire profited from the [[slave-trade]]. Formerly enslaved writers such as [[equiano|Equiano]], organisers and petitioners helped mobilise opposition. Parliament prohibited the British trade in 1807.",
           "sources": [
             "slavedates4",
             "slave1807src"
@@ -3567,14 +3722,14 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "George III's prolonged illness made it impossible for him to carry out duties. The Prince of Wales became Regent under parliamentary arrangements in 1811.",
+          "text": "[[george3|George III]]'s prolonged illness made it impossible for him to carry out duties. The Prince of Wales became Regent under parliamentary arrangements in 1811.",
           "sources": [
             "g4bio",
             "g3bio"
           ]
         },
         {
-          "text": "Britain was still at war with Napoleon. The victory at [[waterloo]] in 1815 was achieved with allies, including Prussia. George III remained king until 1820.",
+          "text": "Britain was still at war with [[napoleon|Napoleon]]. The victory at [[waterloo]] in 1815 was achieved with allies, including Prussia. [[george3|George III]] remained king until 1820.",
           "sources": [
             "waterloo4",
             "g4bio"
@@ -3618,14 +3773,14 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "George IV's daughter Charlotte died in 1817, before he became king. No surviving legitimate child inherited from him; his brother William eventually succeeded.",
+          "text": "[[george4|George IV]]'s daughter Charlotte died in 1817, before he became king. No surviving legitimate child inherited from him; his brother William eventually succeeded.",
           "sources": [
             "g4bio",
             "w4bio"
           ]
         },
         {
-          "text": "After William IV, the crown passed to Victoria, daughter of the Duke of Kent. Britain's rules allowed her to succeed but Hanover's different rules ended the personal union there.",
+          "text": "After [[william4|William IV]], the crown passed to [[victoria|Victoria]], daughter of the Duke of Kent. Britain's rules allowed her to succeed but Hanover's different rules ended the personal union there.",
           "sources": [
             "vicbio",
             "hanover3"
@@ -3669,7 +3824,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Catholics had long faced restrictions on public life. Irish campaigners and ministers pressed for change. George IV ultimately accepted the emancipation law despite his opposition.",
+          "text": "Catholics had long faced restrictions on public life. Irish campaigners and ministers pressed for change. [[george4|George IV]] ultimately accepted the emancipation law despite his opposition.",
           "sources": [
             "g4bio",
             "ireland4"
@@ -3774,7 +3929,7 @@
           ]
         },
         {
-          "text": "Victoria did not become ruler of Hanover. Her family connections spread across Europe, but kinship did not automatically confer constitutional authority in another state.",
+          "text": "[[victoria|Victoria]] did not become ruler of Hanover. Her family connections spread across Europe, but kinship did not automatically confer constitutional authority in another state.",
           "sources": [
             "vicbio",
             "hanover3"
@@ -3923,7 +4078,7 @@
           ]
         },
         {
-          "text": "Nursing reformers including Florence Nightingale became associated with efforts to improve conditions. War became a subject of public scrutiny rather than solely a royal or military affair.",
+          "text": "Nursing reformers including [[nightingale|Florence Nightingale]] became associated with efforts to improve conditions. War became a subject of public scrutiny rather than solely a royal or military affair.",
           "sources": [
             "crimea4"
           ]
@@ -3971,7 +4126,7 @@
           ]
         },
         {
-          "text": "Following repression, imperial governance passed from the Company to the Crown. Victoria acquired the title Empress of India, but the political system remained an unequal colonial regime administered by officials.",
+          "text": "Following repression, imperial governance passed from the Company to the Crown. [[victoria|Victoria]] acquired the title Empress of India, but the political system remained an unequal colonial regime administered by officials.",
           "sources": [
             "vicbio",
             "indianreb4"
@@ -4066,7 +4221,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Gladstone's governments pursued Irish reforms, including disestablishment and proposals for an Irish legislature. The [[home-rule]] question divided the Liberal Party and provoked opposition among unionists.",
+          "text": "During the Victorian era, reforms included disestablishment of the Church of Ireland in 1869. [[gladstone|Gladstone]] later proposed an Irish legislature. The Home Rule question divided the Liberal Party and provoked opposition among unionists.",
           "sources": [
             "ireland4"
           ]
@@ -4120,7 +4275,7 @@
           ]
         },
         {
-          "text": "British internment camps harmed Boer and Black African civilians. Emily Hobhouse publicised suffering. The final settlement extended imperial control; it was not simply a celebration of military success.",
+          "text": "British internment camps harmed Boer and Black African civilians. [[hobhouse|Emily Hobhouse]] publicised suffering. The final settlement extended imperial control; it was not simply a celebration of military success.",
           "sources": [
             "boer4"
           ]
@@ -4161,7 +4316,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Victoria's death ended the British Hanoverian line as a dynastic name. Her son [[edward7]], the child of Albert, began the House of Saxe-Coburg and Gotha.",
+          "text": "[[victoria|Victoria]]'s death ended the British Hanoverian line as a dynastic name. Her son [[edward7]], the child of Albert, began the [[saxe-coburg|House of Saxe-Coburg and Gotha]].",
           "sources": [
             "e7bio",
             "windsorbio"
@@ -4211,7 +4366,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "The Lords rejected the 1909 budget put forward by Lloyd George. The crisis placed the unelected house's powers at the centre of two elections.",
+          "text": "The Lords rejected the 1909 budget put forward by [[lloyd-george|Lloyd George]]. The crisis placed the unelected house's powers at the centre of two elections.",
           "sources": [
             "parlacts4"
           ]
@@ -4260,7 +4415,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "During the [[world-war1]], George V served as a public figurehead while ministers conducted government. Royal connections to Germany became a political vulnerability.",
+          "text": "During the [[world-war1]], [[george5|George V]] served as a public figurehead while ministers conducted government. Royal connections to Germany became a political vulnerability.",
           "sources": [
             "windsorbio",
             "g5bio"
@@ -4301,6 +4456,54 @@
       ]
     },
     {
+      "id": "p4-somme",
+      "type": "story",
+      "title": "The human cost of industrial war",
+      "date": "1916–1920",
+      "region": "Europe",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "The [[somme]] became a symbol of the cost of the First World War. British and French forces fought for months without the decisive breakthrough they had sought.",
+          "sources": [
+            "somme4"
+          ]
+        },
+        {
+          "text": "After the war, public memorials commemorated people who had died. The burial of the [[unknown-warrior]] in 1920 reflected a national culture of remembrance for ordinary service personnel.",
+          "sources": [
+            "ww1archive4"
+          ]
+        }
+      ],
+      "quiz": {
+        "question": "What was the result of the Somme offensive?",
+        "choices": [
+          "A decisive breakthrough ending the war",
+          "A costly campaign without a decisive breakthrough",
+          "The restoration of the Stuarts"
+        ],
+        "correct": 1,
+        "explanation": "The offensive continued for months without resolving the wider war."
+      },
+      "related": [
+        "somme",
+        "unknown-warrior",
+        "haig"
+      ],
+      "investigations": [
+        [
+          "Explore Battle of the Somme",
+          "somme"
+        ],
+        [
+          "Explore Burial of the Unknown Warrior",
+          "unknown-warrior"
+        ]
+      ]
+    },
+    {
       "id": "p4-suffrage",
       "type": "story",
       "title": "Women campaign for the vote",
@@ -4310,7 +4513,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Millicent Fawcett's union pursued peaceful organisation while Emmeline Pankhurst's WSPU adopted militant tactics. Both challenged exclusion from national elections.",
+          "text": "[[fawcett|Millicent Fawcett]]'s union pursued peaceful organisation while [[pankhurst|Emmeline Pankhurst]]'s WSPU adopted militant tactics. Both challenged exclusion from national elections.",
           "sources": [
             "womenvote4"
           ]
@@ -4348,6 +4551,54 @@
         [
           "Investigate Representation of the People Act",
           "votes1918"
+        ]
+      ]
+    },
+    {
+      "id": "p4-easter",
+      "type": "story",
+      "title": "A rebellion and the path to Irish independence",
+      "date": "1916–1921",
+      "region": "Ireland",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "The [[easter-rising]] proclaimed a republic during the First World War. It failed militarily, but the British response, including executions, had profound political consequences.",
+          "sources": [
+            "irishconflict4"
+          ]
+        },
+        {
+          "text": "The later independence war and negotiations produced the [[treaty1921]], which created the basis for a new Dominion. Not everyone in the independence movement accepted that settlement.",
+          "sources": [
+            "treaty1921src"
+          ]
+        }
+      ],
+      "quiz": {
+        "question": "What did the 1921 treaty establish the basis for?",
+        "choices": [
+          "An Irish Free State",
+          "A Stuart restoration",
+          "The 1707 union"
+        ],
+        "correct": 0,
+        "explanation": "The treaty created the framework for the Irish Free State, established in 1922."
+      },
+      "related": [
+        "easter-rising",
+        "treaty1921",
+        "irish-independence-war"
+      ],
+      "investigations": [
+        [
+          "Explore Easter Rising",
+          "easter-rising"
+        ],
+        [
+          "Explore Anglo-Irish Treaty",
+          "treaty1921"
         ]
       ]
     },
@@ -4390,7 +4641,8 @@
         "irish-partition",
         "irish-free-state",
         "irepublic",
-        "union1801"
+        "union1801",
+        "treaty1921"
       ],
       "investigations": [
         [
@@ -4413,7 +4665,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "George V accepted the first Labour ministry in 1924 and later worked with a National Government. Party changes no longer demanded a dynastic change.",
+          "text": "[[george5|George V]] accepted the first Labour ministry in 1924 and later worked with a National Government. Party changes no longer demanded a dynastic change.",
           "sources": [
             "g5bio",
             "pmindex4"
@@ -4464,14 +4716,14 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "[[edward8]] intended to marry Wallis Simpson. The government opposed the proposed arrangement, and consultation with the Dominions showed that marriage and succession affected more than private family life.",
+          "text": "[[edward8]] intended to marry [[wallis|Wallis Simpson]]. The government opposed the proposed arrangement, and consultation with the Dominions showed that marriage and succession affected more than private family life.",
           "sources": [
             "e8bio",
             "succession4"
           ]
         },
         {
-          "text": "Edward signed an instrument of abdication; it took legal effect through statute on 11 December. George VI succeeded, placing his daughter Elizabeth next in line. No coronation was necessary for Edward to have been king.",
+          "text": "Edward signed an instrument of abdication; it took legal effect through statute on 11 December. [[george6|George VI]] succeeded, placing his daughter Elizabeth next in line. No coronation was necessary for Edward to have been king.",
           "sources": [
             "demise4",
             "e8bio",
@@ -4518,7 +4770,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "[[george6]] worked with Churchill during the Second World War. The king and queen visited communities harmed by bombing, while elected government and military leaders directed the national response.",
+          "text": "[[george6]] worked with [[churchill|Churchill]] during the Second World War. The king and queen visited communities harmed by bombing, while elected government and military leaders directed the national response.",
           "sources": [
             "g6bio"
           ]
@@ -4528,6 +4780,12 @@
           "sources": [
             "g6bio",
             "e2service"
+          ]
+        },
+        {
+          "text": "The war was not confined to Britain or Europe. Across Asia, Africa and the Caribbean, soldiers and civilians experienced conflict and mobilisation; surviving museum records document many of these experiences.",
+          "sources": [
+            "ww2archive4"
           ]
         }
       ],
@@ -4545,7 +4803,10 @@
         "world-war2",
         "churchill",
         "george-cross",
-        "queen-mother"
+        "queen-mother",
+        "blitz",
+        "singapore1942",
+        "ve-vj"
       ],
       "investigations": [
         [
@@ -4568,7 +4829,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Attlee's government presided over independence for India and Pakistan. Partition was accompanied by upheaval; the end of empire resulted from political struggle and negotiation, not just royal ceremony.",
+          "text": "[[attlee|Attlee]]'s government presided over independence for India and Pakistan. Partition was accompanied by upheaval; the end of empire resulted from political struggle and negotiation, not just royal ceremony.",
           "sources": [
             "attlee4",
             "moderncommon4"
@@ -4648,7 +4909,8 @@
         "accession1952",
         "coronation1953",
         "philip",
-        "elizabeth2"
+        "elizabeth2",
+        "royal-broadcast"
       ],
       "investigations": [
         [
@@ -4662,6 +4924,55 @@
       ]
     },
     {
+      "id": "p4-suez",
+      "type": "story",
+      "title": "The limits of British power",
+      "date": "1956",
+      "region": "Africa",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "Egyptian president [[nasser]] nationalised the Suez Canal Company. Britain's government under Eden joined France and Israel in military intervention.",
+          "sources": [
+            "suez4"
+          ]
+        },
+        {
+          "text": "The US and other international pressures compelled withdrawal. The episode exposed the limits of Britain's postwar imperial influence; the queen was not the policymaker responsible for this decision.",
+          "sources": [
+            "suez4",
+            "royalrole4"
+          ]
+        }
+      ],
+      "quiz": {
+        "question": "Who led British government policy during Suez?",
+        "choices": [
+          "Elizabeth II acting alone",
+          "Anthony Eden and his government",
+          "Prince Philip"
+        ],
+        "correct": 1,
+        "explanation": "Eden's government was responsible for policy."
+      },
+      "related": [
+        "suez",
+        "eden",
+        "nasser"
+      ],
+      "investigations": [
+        [
+          "Explore Suez Crisis",
+          "suez"
+        ],
+        [
+          "Explore Anthony Eden",
+          "eden"
+        ]
+      ]
+    },
+    {
       "id": "p4-commonwealth",
       "type": "story",
       "title": "A family of independent states",
@@ -4671,7 +4982,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Decolonisation continued during Elizabeth II's reign. Former colonies followed different constitutional paths, with some retaining the monarch and others becoming republics.",
+          "text": "Decolonisation continued during [[elizabeth2|Elizabeth II]]'s reign. Former colonies followed different constitutional paths, with some retaining the monarch and others becoming republics.",
           "sources": [
             "moderncommon4",
             "windsorbio"
@@ -4708,6 +5019,54 @@
         [
           "Investigate Commonwealth realms",
           "commonwealth-realms"
+        ]
+      ]
+    },
+    {
+      "id": "p4-falklands",
+      "type": "story",
+      "title": "War in the South Atlantic",
+      "date": "1982",
+      "region": "Americas",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "Argentina's military government seized the Falkland Islands, a British-administered territory whose sovereignty Argentina claims. [[thatcher|Thatcher]]'s government sent forces to recover them.",
+          "sources": [
+            "falklands4"
+          ]
+        },
+        {
+          "text": "Britain regained control following the war. The episode reflected an elected government's use of defence powers, and the sovereignty dispute did not disappear.",
+          "sources": [
+            "falklands4",
+            "prerogative4"
+          ]
+        }
+      ],
+      "quiz": {
+        "question": "Which institution directed British policy in the conflict?",
+        "choices": [
+          "The medieval Privy Council",
+          "The government led by Margaret Thatcher",
+          "Elizabeth II's private household"
+        ],
+        "correct": 1,
+        "explanation": "The prime minister and her government bore political responsibility."
+      },
+      "related": [
+        "falklands-war",
+        "thatcher"
+      ],
+      "investigations": [
+        [
+          "Explore Falklands War",
+          "falklands-war"
+        ],
+        [
+          "Explore Margaret Thatcher",
+          "thatcher"
         ]
       ]
     },
@@ -4749,7 +5108,10 @@
       "related": [
         "good-friday",
         "devolution1998",
-        "troubles"
+        "troubles",
+        "scot-ref2014",
+        "vote18",
+        "life-peerages"
       ],
       "investigations": [
         [
@@ -4782,7 +5144,8 @@
           "text": "It also removed exclusion simply for marrying a Catholic, while the sovereign's own religious eligibility remained. Charlotte's place ahead of Louis illustrates the age-based rule.",
           "sources": [
             "royalsucc4",
-            "succession4"
+            "succession4",
+            "walesfamily4"
           ]
         }
       ],
@@ -4814,6 +5177,54 @@
       ]
     },
     {
+      "id": "p4-brexit",
+      "type": "story",
+      "title": "A modern constitutional argument",
+      "date": "2016–2020",
+      "region": "Britain",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "The 2016 referendum led to a prolonged dispute over Britain's EU membership and the terms of withdrawal. Parliamentary debates, elections and negotiations shaped the outcome.",
+          "sources": [
+            "brexit4"
+          ]
+        },
+        {
+          "text": "Withdrawal legislation received royal assent before the UK formally left in January 2020. This is a modern example of constitutional form remaining distinct from political choice: Parliament and government debated and implemented the policy.",
+          "sources": [
+            "brexit4",
+            "assent4"
+          ]
+        }
+      ],
+      "quiz": {
+        "question": "What did royal assent do in the withdrawal process?",
+        "choices": [
+          "Replace the result of the referendum",
+          "Make the monarch the chief negotiator",
+          "Complete the legislative process for the relevant Act"
+        ],
+        "correct": 2,
+        "explanation": "Assent was the formal legislative step, not a personal choice of foreign policy."
+      },
+      "related": [
+        "brexit",
+        "royal-assent"
+      ],
+      "investigations": [
+        [
+          "Explore United Kingdom leaves the European Union",
+          "brexit"
+        ],
+        [
+          "Explore Royal Assent",
+          "royal-assent"
+        ]
+      ]
+    },
+    {
       "id": "p4-charles",
       "type": "story",
       "title": "From Elizabeth II to Charles III",
@@ -4823,7 +5234,7 @@
       "volume": 4,
       "paragraphs": [
         {
-          "text": "Elizabeth II died in September 2022. [[charles3]] became sovereign immediately and was subsequently proclaimed. His coronation with Camilla took place in May 2023.",
+          "text": "[[elizabeth2|Elizabeth II]] died in September 2022. [[charles3]] became sovereign immediately and was subsequently proclaimed. His coronation with Camilla took place in May 2023.",
           "sources": [
             "c3bio",
             "access4",
@@ -4852,7 +5263,8 @@
         "accession2022",
         "coronation2023",
         "charles3",
-        "camilla"
+        "camilla",
+        "platinum-jubilee"
       ],
       "investigations": [
         [
@@ -4918,6 +5330,333 @@
         ]
       ],
       "arc": "modern"
+    },
+    {
+      "id": "nelson",
+      "type": "person",
+      "title": "Horatio Nelson",
+      "date": "1758–1805",
+      "region": "Europe",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "British naval commander who died at Trafalgar, a decisive naval victory during the Napoleonic wars.",
+          "sources": [
+            "trafalgar4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trafalgar",
+      "type": "battle",
+      "title": "Battle of Trafalgar",
+      "date": "1805",
+      "region": "Europe",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "The Royal Navy defeated a combined French and Spanish fleet, reinforcing Britain's sea power. [[nelson|Nelson]] died during the battle; the wider war continued.",
+          "sources": [
+            "trafalgar4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "somme",
+      "type": "battle",
+      "title": "Battle of the Somme",
+      "date": "1916",
+      "region": "Europe",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "A major British and French offensive failed to achieve its hoped-for breakthrough and caused immense suffering on both sides.",
+          "sources": [
+            "somme4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "haig",
+      "type": "person",
+      "title": "Douglas Haig",
+      "date": "Commander on the Western Front, 1915–1918",
+      "region": "Europe",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "Senior British commander during the Somme offensive. Historians assess his command in the context of coalition warfare and the limitations of trench warfare.",
+          "sources": [
+            "somme4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unknown-warrior",
+      "type": "event",
+      "title": "Burial of the Unknown Warrior",
+      "date": "1920",
+      "region": "Britain",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "An unidentified serviceman was buried to commemorate those lost in the First World War. Public remembrance offered a role for the monarchy beyond wartime command.",
+          "sources": [
+            "ww1archive4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "easter-rising",
+      "type": "event",
+      "title": "Easter Rising",
+      "date": "1916",
+      "region": "Ireland",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "Irish republicans proclaimed independence in Dublin. British forces suppressed the rising, and executions of leaders helped change the political climate.",
+          "sources": [
+            "irishconflict4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "irish-independence-war",
+      "type": "battle",
+      "title": "Irish War of Independence",
+      "date": "1919–1921",
+      "region": "Ireland",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "The conflict between the Irish independence movement and British forces ended in a negotiated truce and the Anglo-Irish Treaty.",
+          "sources": [
+            "treaty1921src"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "treaty1921",
+      "type": "system",
+      "title": "Anglo-Irish Treaty",
+      "date": "1921–1922",
+      "region": "Ireland",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "An agreement creating an Irish Free State with Dominion status and considerable autonomy. Its terms divided Irish political opinion.",
+          "sources": [
+            "treaty1921src"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blitz",
+      "type": "event",
+      "title": "The Blitz and civilian resilience",
+      "date": "1940–1941",
+      "region": "Britain",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "German bombing caused damage and suffering in British cities. Civil defence, rescue services and communities played central roles; royal visits had a symbolic function.",
+          "sources": [
+            "ww2archive4",
+            "g6bio"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "singapore1942",
+      "type": "battle",
+      "title": "Fall of Singapore",
+      "date": "1942",
+      "region": "Asia",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "The Japanese capture of Singapore was a major British imperial defeat. Prisoners from different backgrounds experienced severe hardship.",
+          "sources": [
+            "ww2archive4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ve-vj",
+      "type": "event",
+      "title": "Victory in Europe and Japan",
+      "date": "1945",
+      "region": "Global",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "The defeat of Germany in May and Japan's surrender later in 1945 ended the world war; postwar reconstruction and colonial conflicts continued.",
+          "sources": [
+            "ww2archive4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suez",
+      "type": "battle",
+      "title": "Suez Crisis",
+      "date": "1956",
+      "region": "Africa",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "Egypt's nationalisation of the canal company led to military intervention by Israel, Britain and France. Diplomatic and financial pressure forced British and French withdrawal.",
+          "sources": [
+            "suez4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eden",
+      "type": "person",
+      "title": "Anthony Eden",
+      "date": "In office 1955–1957",
+      "region": "Britain",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "Prime minister whose government led Britain into the Suez intervention. He resigned in its aftermath.",
+          "sources": [
+            "suez4",
+            "pmindex4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nasser",
+      "type": "person",
+      "title": "Gamal Abdel Nasser",
+      "date": "President of Egypt from 1956",
+      "region": "Africa",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "Egyptian leader who nationalised the canal company, precipitating the Suez Crisis and asserting Egyptian control.",
+          "sources": [
+            "suez4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "falklands-war",
+      "type": "battle",
+      "title": "Falklands War",
+      "date": "1982",
+      "region": "Americas",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "Argentina seized the Falkland Islands, claimed by both states, and Britain retook them by military force. The sovereignty dispute persisted after the war.",
+          "sources": [
+            "falklands4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "life-peerages",
+      "type": "system",
+      "title": "Life Peerages Act",
+      "date": "1958",
+      "region": "Britain",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "Allowed the creation of life peers including women, widening participation in the House of Lords without making it an elected chamber.",
+          "sources": [
+            "parliamentoverview4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brexit",
+      "type": "event",
+      "title": "United Kingdom leaves the European Union",
+      "date": "2016–2020",
+      "region": "Britain",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "A referendum in 2016 was followed by political negotiations and legislation. The UK left the EU on 31 January 2020; the transition period ended later that year.",
+          "sources": [
+            "brexit4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "platinum-jubilee",
+      "type": "event",
+      "title": "Platinum Jubilee of Elizabeth II",
+      "date": "2022",
+      "region": "Britain",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "Elizabeth marked seventy years on the throne, an unprecedented length of reign for a British sovereign.",
+          "sources": [
+            "e2jub",
+            "e2service"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "royal-broadcast",
+      "type": "system",
+      "title": "Royal broadcasting and public communication",
+      "date": "1932 onward",
+      "region": "Britain",
+      "house": "",
+      "volume": 4,
+      "paragraphs": [
+        {
+          "text": "Radio, television and digital communication transformed how the royal family addressed the public. Broadcasting did not confer new political authority.",
+          "sources": [
+            "windsorbio",
+            "christmas4"
+          ]
+        }
+      ]
     }
   ],
   "edges": [
@@ -5196,7 +5935,8 @@
       "child": "george-wales",
       "sources": [
         "succession4",
-        "royalsucc4"
+        "royalsucc4",
+        "walesfamily4"
       ]
     },
     {
@@ -5204,7 +5944,8 @@
       "child": "charlotte-windsor",
       "sources": [
         "succession4",
-        "royalsucc4"
+        "royalsucc4",
+        "walesfamily4"
       ]
     },
     {
@@ -5212,28 +5953,32 @@
       "child": "louis-wales",
       "sources": [
         "succession4",
-        "royalsucc4"
+        "royalsucc4",
+        "walesfamily4"
       ]
     },
     {
       "parent": "catherine-wales",
       "child": "george-wales",
       "sources": [
-        "succession4"
+        "succession4",
+        "walesfamily4"
       ]
     },
     {
       "parent": "catherine-wales",
       "child": "charlotte-windsor",
       "sources": [
-        "succession4"
+        "succession4",
+        "walesfamily4"
       ]
     },
     {
       "parent": "catherine-wales",
       "child": "louis-wales",
       "sources": [
-        "succession4"
+        "succession4",
+        "walesfamily4"
       ]
     },
     {
@@ -5340,7 +6085,7 @@
       "william-wales",
       "catherine-wales",
       "Spouses",
-      "succession4"
+      "walesfamily4"
     ]
   ],
   "updates": {
@@ -5362,6 +6107,16 @@
         "george2",
         "walpole",
         "p4-hanover"
+      ],
+      "paragraphs": [
+        {
+          "text": "Son of Sophia and Ernest Augustus, George succeeded Anne under the statutory Protestant succession in 1714. His reign faced the Jacobite rising of 1715 and the financial upheaval of the South Sea Bubble. Walpole's rise marked a step toward cabinet government.",
+          "sources": [
+            "george1src",
+            "walpole4",
+            "succession3"
+          ]
+        }
       ]
     },
     "hanover": {
